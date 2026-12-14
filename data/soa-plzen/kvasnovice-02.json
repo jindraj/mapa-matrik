@@ -41,6 +41,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 23,
+   "type": "N",
+   "year": 1770,
+   "months": "IV",
+   "page": "34",
+   "by": "jindraj"
+  },
+  {
    "scan": 25,
    "type": "N",
    "year": 1770,
@@ -60,6 +68,14 @@
    "year": 1771,
    "year_to": 1772,
    "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1772,
+   "months": "VI",
+   "page": "44",
+   "by": "jindraj"
   },
   {
    "scan": 29,
@@ -90,6 +106,22 @@
    "by": "pe-pan"
   },
   {
+   "scan": 33,
+   "type": "N",
+   "year": 1773,
+   "months": "XI",
+   "page": "54",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1776,
+   "months": "V",
+   "page": "74",
+   "by": "jindraj"
+  },
+  {
    "scan": 46,
    "type": "N",
    "year": 1776,
@@ -104,11 +136,35 @@
    "by": "pe-pan"
   },
   {
+   "scan": 54,
+   "type": "N",
+   "year": 1778,
+   "months": "XI",
+   "page": "97",
+   "by": "jindraj"
+  },
+  {
    "scan": 56,
    "type": "N",
    "year": 1779,
    "months": "VI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1780,
+   "months": "V",
+   "page": "110",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1783,
+   "months": "IV",
+   "page": "145",
+   "by": "jindraj"
   },
   {
    "scan": 121,
@@ -139,6 +195,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 170,
+   "type": "Z",
+   "year": 1778,
+   "months": "XII",
+   "page": "60",
+   "by": "jindraj"
+  },
+  {
    "scan": 171,
    "type": "Z",
    "year": 1780,
@@ -157,6 +221,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

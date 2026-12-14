@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "techonice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/techonice-02",
+ "signature": "Těchonice 02",
+ "parish": "Těchonice",
+ "records": {
+  "O": "1787–1833"
+ },
+ "points": [
+  {
+   "scan": 128,
+   "type": "O",
+   "year": 1820,
+   "months": "II",
+   "page": "11",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

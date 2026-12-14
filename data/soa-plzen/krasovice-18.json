@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-18",
+ "signature": "Krašovice 18",
+ "parish": "Krašovice",
+ "records": {
+  "Z": "1849–1946"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1880,
+   "months": "VIII",
+   "page": "fol. 78",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1883,
+   "months": "IX",
+   "page": "fol. 81",
+   "by": "jindraj"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1887,
+   "months": "I",
+   "page": "fol. 85",
+   "by": "jindraj"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1863,
+   "months": "IV",
+   "page": "95",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1864,
+   "months": "XII",
+   "page": "96",
+   "by": "jindraj"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1867,
+   "months": "IV",
+   "page": "98",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

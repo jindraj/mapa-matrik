@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-40",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-40",
+ "signature": "Blovice 40",
+ "parish": "Blovice",
+ "records": {
+  "O": "1903–1930"
+ },
+ "points": [
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1919,
+   "months": "II",
+   "page": "171",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

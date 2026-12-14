@@ -1,0 +1,260 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zebnice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/zebnice-08",
+ "signature": "Žebnice 08",
+ "parish": "Žebnice",
+ "records": {
+  "N": "1784–1860",
+  "O": "1784–1860",
+  "Z": "1784–1860"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1790,
+   "months": "VII",
+   "page": "3",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1802,
+   "months": "II",
+   "page": "10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1807,
+   "months": "VII",
+   "page": "16",
+   "by": "jindraj"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1810,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1812,
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1816,
+   "months": "II–III",
+   "page": "28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1821,
+   "months": "IV",
+   "page": "24–25",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1832,
+   "months": "IX",
+   "page": "29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1841,
+   "months": "XI",
+   "page": "50",
+   "by": "jindraj"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1845,
+   "months": "V",
+   "page": "56",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1848,
+   "months": "X",
+   "page": "39",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1850,
+   "months": "I",
+   "page": "40",
+   "by": "jindraj"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1853,
+   "months": "I–VI",
+   "page": "44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1854,
+   "year_to": 1855,
+   "months": "IX–VII",
+   "page": "44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1857,
+   "year_to": 1858,
+   "months": "IX–II",
+   "page": "46",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1827,
+   "months": "X",
+   "page": "11",
+   "by": "jindraj"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1837,
+   "months": "III",
+   "page": "14–63",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1849,
+   "months": "II–XII",
+   "page": "65",
+   "by": "jindraj"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1858,
+   "months": "X",
+   "page": "69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1860,
+   "months": "X",
+   "page": "70",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1804,
+   "months": "XI",
+   "page": "7",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1828,
+   "months": "III",
+   "page": "17",
+   "by": "jindraj"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1836,
+   "months": "XII",
+   "page": "22",
+   "by": "jindraj"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1842,
+   "months": "II",
+   "page": "26",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1842,
+   "year_to": 1843,
+   "months": "IV–III",
+   "page": "27",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1847,
+   "year_to": 1848,
+   "months": "II–VI",
+   "page": "29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1853,
+   "months": "IV",
+   "page": "116",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1853,
+   "year_to": 1854,
+   "months": "VI–IX",
+   "page": "116",
+   "by": "jindraj"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1858,
+   "year_to": 1859,
+   "months": "XI",
+   "page": "117",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

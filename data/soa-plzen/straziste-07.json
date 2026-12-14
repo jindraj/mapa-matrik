@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "straziste-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/straziste-07",
+ "signature": "Strážiště 07",
+ "parish": "Strážiště",
+ "records": {
+  "Z": "1805–1839"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1807,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1808,
+   "months": "X",
+   "page": "2",
+   "by": "jindraj"
+  },
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1821,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1828,
+   "by": "jindraj"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1835,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1829,
+   "months": "V",
+   "page": "138",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1835,
+   "months": "II",
+   "page": "142",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-11",
+ "signature": "Strašín 11",
+ "parish": "Strašín",
+ "records": {
+  "Z": "1793–1836"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1827,
+   "months": "VI",
+   "page": "46",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

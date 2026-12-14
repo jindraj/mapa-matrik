@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-24",
+ "signature": "Blovice 24",
+ "parish": "Blovice",
+ "records": {
+  "O": "1828–1828"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1828,
+   "months": "II",
+   "page": "fol. 30",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

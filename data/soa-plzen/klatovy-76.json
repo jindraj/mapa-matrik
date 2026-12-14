@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-76",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-76",
+ "signature": "Klatovy 76",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1888–1907"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1888,
+   "months": "II",
+   "page": "fol. 2",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

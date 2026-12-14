@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zebnice-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/zebnice-19",
+ "signature": "Žebnice 19",
+ "parish": "Žebnice",
+ "records": {
+  "N": "1861–1897",
+  "O": "1861–1897",
+  "Z": "1861–1897"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1890,
+   "months": "IV",
+   "page": "fol. 26",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1891,
+   "months": "VII",
+   "page": "fol. 28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1894,
+   "months": "I",
+   "page": "fol. 30",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1896,
+   "months": "VI",
+   "page": "fol. 34",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1897,
+   "months": "X",
+   "page": "fol. 35",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

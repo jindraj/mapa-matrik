@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-23",
+ "signature": "Blovice 23",
+ "parish": "Blovice",
+ "records": {
+  "O": "1822–1822"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1822,
+   "months": "I",
+   "page": "83",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

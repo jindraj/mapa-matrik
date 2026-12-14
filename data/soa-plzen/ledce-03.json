@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "ledce-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/ledce-03",
+ "signature": "Ledce 03",
+ "parish": "Ledce",
+ "records": {
+  "N": "1704–1730",
+  "O": "1704–1730",
+  "Z": "1704–1730"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1714,
+   "months": "IV",
+   "page": "53",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1716,
+   "months": "IV",
+   "page": "65",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1717,
+   "months": "VII",
+   "page": "76",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1721,
+   "months": "X",
+   "page": "114",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1723,
+   "months": "VIII",
+   "page": "135",
+   "by": "jindraj"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1727,
+   "months": "II",
+   "page": "179",
+   "by": "jindraj"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1727,
+   "months": "III",
+   "page": "109",
+   "by": "jindraj"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1727,
+   "months": "XII",
+   "page": "119",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

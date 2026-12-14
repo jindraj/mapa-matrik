@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-22",
+ "signature": "Vrčeň 22",
+ "parish": "Vrčeň",
+ "records": {
+  "Z": "1905–1905"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1905,
+   "months": "XI",
+   "page": "fol. 160",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

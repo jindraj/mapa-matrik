@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8510",
+ "url": "https://digi.ceskearchivy.cz/8510",
+ "signature": "Volenice 12",
+ "parish": "Volenice",
+ "records": {
+  "N": "1873–1883"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1882,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1873,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 292,
+   "type": "N",
+   "year": 1874,
+   "months": "V",
+   "page": "324",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

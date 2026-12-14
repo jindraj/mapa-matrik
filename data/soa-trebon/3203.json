@@ -1,0 +1,224 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3203",
+ "url": "https://digi.ceskearchivy.cz/3203",
+ "signature": "Dobrš 1",
+ "parish": "Dobrš",
+ "records": {
+  "N": "1697–1756",
+  "Z": "1697–1756"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1709,
+   "year_to": 1710,
+   "months": "XI–II",
+   "page": "54",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1713,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1718,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1729,
+   "page": "102",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1731,
+   "months": "II",
+   "page": "138",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1732,
+   "months": "XI",
+   "page": "145",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1733,
+   "months": "VII",
+   "page": "147",
+   "by": "jindraj"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1734,
+   "months": "I",
+   "page": "149",
+   "by": "jindraj"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1734,
+   "months": "V",
+   "page": "151",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1735,
+   "months": "XII",
+   "page": "157",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1736,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1737,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1740,
+   "months": "I",
+   "page": "193",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1740,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1741,
+   "months": "IV",
+   "page": "178",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1743,
+   "months": "II",
+   "page": "184",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1744,
+   "months": "XI",
+   "page": "191",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1747,
+   "months": "VIII",
+   "page": "201",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1747,
+   "months": "XII",
+   "page": "202",
+   "by": "jindraj"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1750,
+   "months": "I",
+   "page": "207",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1751,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1751,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1752,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1756,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1740,
+   "months": "V",
+   "page": "341",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

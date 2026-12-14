@@ -15,12 +15,31 @@
    "type": "Z",
    "year": 1842,
    "by": "schranka"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1847,
+   "months": "XI",
+   "page": "fol. 27",
+   "by": "jindraj"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1847,
+   "months": "XII",
+   "by": "jindraj"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

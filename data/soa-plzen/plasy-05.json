@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plasy-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/plasy-05",
+ "signature": "Plasy 05",
+ "parish": "Plasy",
+ "records": {
+  "N": "1784–1799",
+  "O": "1784–1799",
+  "Z": "1784–1799"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1788,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1790,
+   "months": "VIII",
+   "page": "fol. 11",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

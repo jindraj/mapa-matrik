@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8165",
+ "url": "https://digi.ceskearchivy.cz/8165",
+ "signature": "Vacov 29",
+ "parish": "Vacov",
+ "records": {
+  "O": "1829–1923"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1875,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

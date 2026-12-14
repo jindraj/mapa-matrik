@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-01",
+ "signature": "Křečov 01 (N 1684–1705",
+ "parish": "Křečov 01 (N 1684–1705",
+ "records": {
+  "N": "1684–1705",
+  "O": "1684–1705"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1686,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1689,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1693,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1697,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1705,
+   "months": "V",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

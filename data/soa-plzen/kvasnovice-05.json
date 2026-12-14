@@ -123,17 +123,37 @@
    "by": "pe-pan"
   },
   {
+   "scan": 114,
+   "type": "Z",
+   "year": 1784,
+   "months": "VII",
+   "page": "1",
+   "by": "jindraj"
+  },
+  {
    "scan": 116,
    "type": "Z",
    "year": 1791,
    "year_to": 1792,
    "by": "pe-pan"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1814,
+   "months": "III",
+   "page": "10",
+   "by": "jindraj"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

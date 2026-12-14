@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "straziste-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/straziste-02",
+ "signature": "Strážiště 02",
+ "parish": "Strážiště",
+ "records": {
+  "N": "1784–1801"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1788,
+   "months": "IV",
+   "page": "1",
+   "by": "jindraj"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1789,
+   "months": "XII",
+   "page": "2",
+   "by": "jindraj"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "IX–III",
+   "page": "5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1795,
+   "months": "XII",
+   "page": "6",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1797,
+   "months": "IV–VI",
+   "page": "7",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1789,
+   "months": "IV",
+   "page": "22",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1794,
+   "months": "I",
+   "page": "27",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

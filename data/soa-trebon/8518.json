@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8518",
+ "url": "https://digi.ceskearchivy.cz/8518",
+ "signature": "Volenice 20",
+ "parish": "Volenice",
+ "records": {
+  "O": "1888–1911"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1888,
+   "months": "XI",
+   "page": "6",
+   "by": "jindraj"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1889,
+   "months": "II",
+   "page": "11",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1894,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "page": "70",
+   "by": "jindraj"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1903,
+   "months": "II",
+   "page": "110",
+   "by": "jindraj"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1904,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1905,
+   "months": "II",
+   "page": "129",
+   "by": "jindraj"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1906,
+   "months": "I",
+   "page": "134",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

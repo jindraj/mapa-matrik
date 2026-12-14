@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uboc-02",
+ "url": "https://www.portafontium.eu/register/soap-do/uboc-02",
+ "signature": "Úboč 02",
+ "parish": "Úboč",
+ "records": {
+  "N": "1746–1777",
+  "O": "1746–1777",
+  "Z": "1746–1777"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1746,
+   "months": "IX",
+   "page": "6",
+   "by": "jindraj"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1748,
+   "months": "XII",
+   "page": "23",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1751,
+   "months": "I",
+   "page": "40",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1754,
+   "months": "VI",
+   "page": "78",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1757,
+   "months": "II",
+   "page": "106",
+   "by": "jindraj"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1758,
+   "months": "XII",
+   "page": "123",
+   "by": "jindraj"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1765,
+   "months": "III",
+   "page": "212",
+   "by": "jindraj"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1768,
+   "months": "IV",
+   "page": "260",
+   "by": "jindraj"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1771,
+   "months": "I",
+   "page": "289",
+   "by": "jindraj"
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1757,
+   "months": "XII",
+   "page": "735",
+   "by": "jindraj"
+  },
+  {
+   "scan": 285,
+   "type": "Z",
+   "year": 1758,
+   "months": "XII",
+   "page": "739",
+   "by": "jindraj"
+  },
+  {
+   "scan": 314,
+   "type": "Z",
+   "year": 1768,
+   "months": "V",
+   "page": "797",
+   "by": "jindraj"
+  },
+  {
+   "scan": 322,
+   "type": "Z",
+   "year": 1771,
+   "months": "I",
+   "page": "812",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

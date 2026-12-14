@@ -11,18 +11,160 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1822,
+   "months": "XI",
+   "page": "11–12",
+   "place": "Dobrš",
+   "by": "jindraj"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1812,
+   "months": "X",
+   "page": "37–38",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1829,
+   "months": "II",
+   "page": "49",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1831,
+   "by": "jindraj"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1835,
+   "year_to": 1838,
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1806,
+   "months": "XI",
+   "page": "107–108",
+   "place": "Kvášťovice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1811,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1834,
+   "months": "I",
+   "page": "122–123",
+   "by": "jindraj"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1839,
+   "months": "II",
+   "page": "129–130",
+   "by": "jindraj"
+  },
+  {
    "scan": 64,
    "type": "O",
    "year": 1818,
    "year_to": 1821,
    "page": "172–173",
    "by": "schranka"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1807,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "page": "251–252",
+   "place": "Zálesí",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1825,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1832,
+   "months": "I",
+   "page": "261",
+   "by": "jindraj"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1833,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1834,
+   "months": "XI",
+   "page": "284",
+   "by": "jindraj"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1836,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1817,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1829,
+   "months": "II",
+   "by": "jindraj"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

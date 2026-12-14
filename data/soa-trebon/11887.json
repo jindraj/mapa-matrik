@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11887",
+ "url": "https://digi.ceskearchivy.cz/11887",
+ "signature": "Volenice 20A",
+ "parish": "Volenice",
+ "records": {
+  "O": "1912–1933"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1914,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1914,
+   "months": "II",
+   "page": "23",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1919,
+   "months": "V–VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1920,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "straziste-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/straziste-03",
+ "signature": "Strážiště 03",
+ "parish": "Strážiště",
+ "records": {
+  "O": "1787–1804"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1804,
+   "months": "VI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

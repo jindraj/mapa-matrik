@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-44",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-44",
+ "signature": "Blovice 44",
+ "parish": "Blovice",
+ "records": {
+  "N": "1910–1910"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1910,
+   "months": "V",
+   "page": "28",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

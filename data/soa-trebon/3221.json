@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3221",
+ "url": "https://digi.ceskearchivy.cz/3221",
+ "signature": "Dobrš 19",
+ "parish": "Dobrš",
+ "records": {
+  "Z": "1804–1839"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1815,
+   "months": "II",
+   "place": "Dražov",
+   "by": "jindraj"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1804,
+   "months": "IV",
+   "place": "Hořejšice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1820,
+   "page": "683–684",
+   "place": "Hořejšice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1838,
+   "months": "I",
+   "page": "83",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1815,
+   "months": "IV",
+   "page": "697–698",
+   "by": "jindraj"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1815,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1822,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1825,
+   "months": "III",
+   "page": "219",
+   "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1827,
+   "months": "I",
+   "page": "223",
+   "by": "jindraj"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1829,
+   "months": "III",
+   "page": "225",
+   "by": "jindraj"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1831,
+   "months": "VII",
+   "page": "227",
+   "by": "jindraj"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1833,
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

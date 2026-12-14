@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-15",
+ "signature": "Dolní Bělá 15",
+ "parish": "Dolní Bělá",
+ "records": {
+  "Z": "1857–1888"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1863,
+   "months": "III",
+   "page": "11",
+   "by": "jindraj"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1864,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1866,
+   "months": "V",
+   "page": "fol. 17",
+   "by": "jindraj"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1877,
+   "months": "III",
+   "page": "38",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1863,
+   "months": "IX",
+   "page": "51",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1868,
+   "months": "XII",
+   "page": "55",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1874,
+   "months": "VIII–X",
+   "page": "59",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1874,
+   "months": "VII",
+   "page": "fol. 59",
+   "place": "Dražeň",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1875,
+   "months": "X",
+   "page": "60",
+   "by": "jindraj"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1874,
+   "months": "III",
+   "page": "fol. 94",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1881,
+   "months": "V–X",
+   "page": "105",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1881,
+   "months": "XI",
+   "page": "106",
+   "by": "jindraj"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1883,
+   "months": "IX",
+   "page": "108",
+   "by": "jindraj"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1879,
+   "months": "VII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

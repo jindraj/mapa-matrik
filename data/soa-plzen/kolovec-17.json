@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolovec-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolovec-17",
+ "signature": "Koloveč 17 (N/O/Z 1852–1870)",
+ "parish": "Koloveč 17 (N/O/Z 1852–1870)",
+ "records": {
+  "N": "1852–1870",
+  "O": "1852–1870",
+  "Z": "1852–1870"
+ },
+ "points": [
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1869,
+   "months": "III",
+   "page": "fol. 127",
+   "by": "jindraj"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1870,
+   "months": "IX",
+   "page": "fol. 142",
+   "by": "jindraj"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1865,
+   "months": "IX",
+   "page": "fol. 163",
+   "by": "jindraj"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1869,
+   "months": "I",
+   "page": "fol. 171",
+   "by": "jindraj"
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1854,
+   "months": "VI",
+   "page": "fol. 194",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

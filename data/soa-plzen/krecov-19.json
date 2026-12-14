@@ -1,0 +1,239 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-19",
+ "signature": "Křečov 19",
+ "parish": "Křečov",
+ "records": {
+  "N": "1871–1883"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1871,
+   "months": "VIII",
+   "page": "fol. 4",
+   "by": "jindraj"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1872,
+   "months": "II",
+   "page": "13",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1873,
+   "months": "I",
+   "page": "29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1873,
+   "months": "III",
+   "page": "fol. 33",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1874,
+   "months": "I",
+   "page": "42",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1874,
+   "months": "V",
+   "page": "fol. 47",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1874,
+   "months": "XII",
+   "page": "fol. 53",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1875,
+   "months": "II",
+   "page": "fol. 55",
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1875,
+   "months": "V",
+   "page": "57",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1876,
+   "months": "VI",
+   "page": "fol. 69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1876,
+   "months": "IX",
+   "page": "71",
+   "by": "jindraj"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1877,
+   "months": "II",
+   "page": "76",
+   "by": "jindraj"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1877,
+   "months": "IX",
+   "page": "fol. 80",
+   "by": "jindraj"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1878,
+   "months": "VI",
+   "page": "90",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1878,
+   "months": "VII",
+   "page": "91",
+   "by": "jindraj"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1878,
+   "months": "VIII",
+   "page": "93",
+   "by": "jindraj"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1878,
+   "months": "IX",
+   "page": "94",
+   "by": "jindraj"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1878,
+   "months": "X",
+   "page": "95",
+   "by": "jindraj"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1879,
+   "months": "II",
+   "page": "fol. 98",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1879,
+   "months": "IV",
+   "page": "fol. 100",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1879,
+   "months": "XII",
+   "page": "fol. 106",
+   "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1879,
+   "months": "XII",
+   "page": "107",
+   "by": "jindraj"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1880,
+   "months": "VII",
+   "page": "fol. 113",
+   "by": "jindraj"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1881,
+   "months": "IV",
+   "page": "121",
+   "by": "jindraj"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1881,
+   "months": "IV",
+   "page": "122",
+   "by": "jindraj"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1882,
+   "months": "II",
+   "page": "fol. 129",
+   "by": "jindraj"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1883,
+   "months": "IV",
+   "page": "143",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

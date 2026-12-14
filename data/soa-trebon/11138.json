@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11138",
+ "url": "https://digi.ceskearchivy.cz/11138",
+ "signature": "Písek 30A",
+ "parish": "Písek",
+ "records": {
+  "N": "1891–1920"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1919,
+   "months": "I",
+   "page": "281",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

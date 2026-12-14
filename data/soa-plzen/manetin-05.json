@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-05",
+ "signature": "Manětín 05",
+ "parish": "Manětín",
+ "records": {
+  "N": "1724–1742",
+  "O": "1724–1742",
+  "Z": "1724–1742"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1724,
+   "months": "IV",
+   "place": "Hvozd",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1726,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1733,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1736,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1739,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1729,
+   "months": "IV",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

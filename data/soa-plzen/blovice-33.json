@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-33",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-33",
+ "signature": "Blovice 33",
+ "parish": "Blovice",
+ "records": {
+  "N": "1876–1880"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1876,
+   "months": "III",
+   "page": "45",
+   "by": "jindraj"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1877,
+   "months": "XI",
+   "page": "100",
+   "by": "jindraj"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1878,
+   "months": "IX",
+   "page": "131",
+   "by": "jindraj"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1880,
+   "months": "IV",
+   "page": "204",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

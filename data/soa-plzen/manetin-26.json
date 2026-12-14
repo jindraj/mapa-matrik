@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-26",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-26",
+ "signature": "Manětín 26",
+ "parish": "Manětín",
+ "records": {
+  "N": "1850–1907"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1864,
+   "months": "XI",
+   "page": "fol. 19",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1867,
+   "months": "IV",
+   "page": "fol. 20",
+   "by": "jindraj"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1871,
+   "months": "V",
+   "page": "fol. 23",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1874,
+   "months": "II",
+   "page": "fol. 25",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1876,
+   "months": "V",
+   "page": "27",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1878,
+   "months": "V",
+   "page": "29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1880,
+   "months": "V",
+   "page": "30",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1882,
+   "months": "VII",
+   "page": "32",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1884,
+   "months": "VII",
+   "page": "34",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1887,
+   "months": "VII",
+   "page": "36",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

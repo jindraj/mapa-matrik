@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-23",
+ "signature": "Bukovník 23",
+ "parish": "Bukovník",
+ "records": {
+  "Z": "1813–1813"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1813,
+   "months": "III",
+   "page": "185",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

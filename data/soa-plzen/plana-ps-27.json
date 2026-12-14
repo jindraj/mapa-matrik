@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-27",
+ "signature": "Planá (PS) 27",
+ "parish": "Planá (PS)",
+ "records": {
+  "N": "1842–1902"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1844,
+   "months": "VII",
+   "page": "16",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1847,
+   "months": "V",
+   "page": "29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1850,
+   "months": "II",
+   "page": "fol. 39",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1852,
+   "months": "IV",
+   "page": "50",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

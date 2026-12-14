@@ -1,0 +1,155 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3208",
+ "url": "https://digi.ceskearchivy.cz/3208",
+ "signature": "Dobrš 6",
+ "parish": "Dobrš",
+ "records": {
+  "N": "1820–1901"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1834,
+   "months": "V",
+   "page": "450",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1843,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1851,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1853,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1855,
+   "months": "III",
+   "page": "39",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1857,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1858,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1860,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1863,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1865,
+   "months": "V–X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1866,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1869,
+   "months": "VI–VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1871,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1873,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1876,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1880,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1882,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1885,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1887,
+   "months": "XI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

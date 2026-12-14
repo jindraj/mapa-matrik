@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plasy-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/plasy-14",
+ "signature": "Plasy 14",
+ "parish": "Plasy",
+ "records": {
+  "O": "1857–1909"
+ },
+ "points": [
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1909,
+   "months": "I",
+   "page": "159",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

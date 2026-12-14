@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-10",
+ "signature": "Dolní Bělá 10",
+ "parish": "Dolní Bělá",
+ "records": {
+  "O": "1813–1832"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1813,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1814,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1823,
+   "page": "fol. 4",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1827,
+   "months": "I–II",
+   "page": "fol. 5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1832,
+   "months": "II",
+   "page": "fol. 8",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1832,
+   "months": "VII",
+   "page": "fol. 2",
+   "by": "jindraj"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1826,
+   "months": "X",
+   "page": "fol. 15",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1818,
+   "months": "VI",
+   "page": "fol. 55",
+   "by": "jindraj"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1828,
+   "months": "XI",
+   "page": "59",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1823,
+   "months": "V",
+   "page": "fol. 66",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

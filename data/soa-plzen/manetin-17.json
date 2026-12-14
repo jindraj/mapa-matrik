@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-17",
+ "signature": "Manětín 17",
+ "parish": "Manětín",
+ "records": {
+  "Z": "1801–1844"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1801,
+   "months": "I",
+   "page": "5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1806,
+   "months": "IV",
+   "page": "6",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1817,
+   "months": "IV",
+   "page": "10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1844,
+   "months": "III",
+   "page": "22–23",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1808,
+   "months": "IV",
+   "page": "10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1829,
+   "page": "20",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1836,
+   "months": "XI",
+   "page": "26",
+   "place": "Vladměřice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1804,
+   "months": "IX",
+   "page": "6",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1809,
+   "months": "VIII",
+   "page": "9",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1823,
+   "months": "VII",
+   "page": "15",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

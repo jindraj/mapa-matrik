@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dlouha-ves-05",
+ "url": "https://www.portafontium.eu/register/soap-pl/dlouha-ves-05",
+ "signature": "Dlouhá Ves 05",
+ "parish": "Dlouhá Ves",
+ "records": {
+  "O": "1784–1929"
+ },
+ "points": [
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1838,
+   "months": "III",
+   "page": "26–27",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

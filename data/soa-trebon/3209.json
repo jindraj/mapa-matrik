@@ -1,0 +1,177 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3209",
+ "url": "https://digi.ceskearchivy.cz/3209",
+ "signature": "Dobrš 7",
+ "parish": "Dobrš",
+ "records": {
+  "N": "1820–1910"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1830,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1830,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1834,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1861,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1861,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1862,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1864,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1867,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1871,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1871,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1874,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1875,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1896,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1897,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1897,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1900,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1900,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1902,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1902,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1904,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1907,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1909,
+   "months": "X",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

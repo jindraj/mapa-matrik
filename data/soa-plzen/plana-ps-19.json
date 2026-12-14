@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plana-ps-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/plana-ps-19",
+ "signature": "Planá (PS) 19",
+ "parish": "Planá (PS)",
+ "records": {
+  "N": "1822–1841"
+ },
+ "points": [
+  {
+   "scan": 613,
+   "type": "N",
+   "year": 1832,
+   "months": "VIII",
+   "page": "fol. 31",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

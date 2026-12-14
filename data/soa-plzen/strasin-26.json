@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "strasin-26",
+ "url": "https://www.portafontium.eu/register/soap-pn/strasin-26",
+ "signature": "Strašín 26",
+ "parish": "Strašín",
+ "records": {
+  "O": "1903–1926"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1911,
+   "months": "XI",
+   "page": "135–136",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

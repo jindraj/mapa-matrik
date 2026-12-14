@@ -1,0 +1,182 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-12",
+ "signature": "Křečov 12",
+ "parish": "Křečov",
+ "records": {
+  "O": "1809–1846"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1831,
+   "months": "II",
+   "page": "10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1837,
+   "months": "XI",
+   "page": "13",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1813,
+   "months": "XI",
+   "page": "42",
+   "place": "Štichovice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1822,
+   "months": "IX",
+   "page": "47",
+   "by": "jindraj"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1831,
+   "months": "II",
+   "page": "59",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1834,
+   "months": "X–VII",
+   "page": "63",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1837,
+   "months": "XI",
+   "page": "66",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1841,
+   "months": "VIII",
+   "page": "71",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1841,
+   "months": "X",
+   "page": "72",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1841,
+   "months": "XI",
+   "page": "74–75",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1843,
+   "months": "V–VI",
+   "page": "78–79",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1843,
+   "months": "VIII",
+   "page": "80–81",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1846,
+   "months": "V",
+   "page": "86–87",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1839,
+   "months": "II",
+   "page": "129",
+   "by": "jindraj"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1809,
+   "months": "V",
+   "page": "185",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1838,
+   "months": "XI",
+   "page": "222",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1825,
+   "months": "IX",
+   "page": "257",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1837,
+   "months": "II",
+   "page": "264",
+   "by": "jindraj"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1811,
+   "months": "XI",
+   "page": "293",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "page": "308–309",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

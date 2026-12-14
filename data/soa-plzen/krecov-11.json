@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-11",
+ "signature": "Křečov 11",
+ "parish": "Křečov",
+ "records": {
+  "N": "1860–1860"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1860,
+   "months": "I",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

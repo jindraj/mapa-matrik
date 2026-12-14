@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsice-02",
+ "signature": "Horšice 02",
+ "parish": "Horšice",
+ "records": {
+  "N": "1783–1806"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1800,
+   "months": "IV",
+   "page": "fol. 36",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1802,
+   "months": "V",
+   "page": "fol. 39",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1805,
+   "months": "VIII",
+   "page": "fol. 45",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

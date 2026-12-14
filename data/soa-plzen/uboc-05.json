@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uboc-05",
+ "url": "https://www.portafontium.eu/register/soap-do/uboc-05",
+ "signature": "Úboč 05",
+ "parish": "Úboč",
+ "records": {
+  "N": "1784–1845",
+  "O": "1784–1845",
+  "Z": "1784–1845"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1831,
+   "months": "II",
+   "page": "40–41",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1831,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1786,
+   "months": "III",
+   "page": "150",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1789,
+   "months": "I",
+   "page": "156",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1791,
+   "months": "XI",
+   "page": "162",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1794,
+   "months": "VII",
+   "page": "167",
+   "by": "jindraj"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1810,
+   "months": "II",
+   "page": "206–207",
+   "by": "jindraj"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1813,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1818,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1821,
+   "months": "X",
+   "page": "243",
+   "by": "jindraj"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1824,
+   "months": "XII",
+   "page": "250",
+   "by": "jindraj"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1831,
+   "months": "VII",
+   "page": "fol. 44",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

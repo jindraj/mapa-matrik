@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "techonice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/techonice-06",
+ "signature": "Těchonice 06",
+ "parish": "Těchonice",
+ "records": {
+  "N": "1834–1886"
+ },
+ "points": [
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1848,
+   "months": "XI",
+   "page": "fol. 169",
+   "by": "jindraj"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1850,
+   "months": "I",
+   "page": "fol. 170",
+   "by": "jindraj"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1852,
+   "months": "X",
+   "page": "fol. 173",
+   "by": "jindraj"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1856,
+   "months": "IV",
+   "page": "fol. 178",
+   "by": "jindraj"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1859,
+   "months": "II",
+   "page": "fol. 181",
+   "by": "jindraj"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1864,
+   "months": "XI",
+   "page": "fol. 191",
+   "by": "jindraj"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1870,
+   "months": "XII",
+   "page": "fol. 203",
+   "by": "jindraj"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1874,
+   "months": "VIII",
+   "page": "fol. 208",
+   "by": "jindraj"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1876,
+   "months": "I",
+   "page": "fol. 211",
+   "by": "jindraj"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1877,
+   "months": "IX",
+   "page": "fol. 215",
+   "by": "jindraj"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1879,
+   "months": "IX",
+   "page": "fol. 218",
+   "by": "jindraj"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1881,
+   "months": "XII",
+   "page": "fol. 222",
+   "by": "jindraj"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1884,
+   "months": "III",
+   "page": "fol. 224",
+   "by": "jindraj"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1886,
+   "months": "II",
+   "page": "fol. 227",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-27",
+ "signature": "Vrčeň 27",
+ "parish": "Vrčeň",
+ "records": {
+  "N": "1875–1910"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1875,
+   "months": "IV",
+   "page": "fol. 21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1876,
+   "months": "III",
+   "page": "fol. 22",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1880,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1883,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1888,
+   "months": "II",
+   "page": "fol. 43",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1888,
+   "months": "VI",
+   "page": "fol. 44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1890,
+   "months": "VII",
+   "page": "fol. 48",
+   "by": "jindraj"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1891,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1893,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1895,
+   "months": "X–XII",
+   "page": "fol. 61",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1897,
+   "months": "II",
+   "page": "fol. 63",
+   "by": "jindraj"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1898,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1899,
+   "months": "VIII",
+   "page": "fol. 69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1901,
+   "months": "X",
+   "page": "fol. 73",
+   "by": "jindraj"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1902,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1904,
+   "months": "X",
+   "page": "fol. 80",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1905,
+   "months": "I",
+   "page": "fol. 81",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1907,
+   "months": "V",
+   "page": "fol. 87",
+   "by": "jindraj"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1910,
+   "months": "V",
+   "page": "fol. 95",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

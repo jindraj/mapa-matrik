@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-05",
+ "signature": "Němčice 05",
+ "parish": "Němčice",
+ "records": {
+  "N": "1802–1832"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1806,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1816,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1822,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

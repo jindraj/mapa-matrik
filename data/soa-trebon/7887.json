@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7887",
+ "url": "https://digi.ceskearchivy.cz/7887",
+ "signature": "Tábor 34",
+ "parish": "Tábor",
+ "records": {
+  "O": "1852–1870"
+ },
+ "points": [
+  {
+   "scan": 258,
+   "type": "O",
+   "year": 1868,
+   "months": "VIII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

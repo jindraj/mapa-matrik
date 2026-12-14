@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-46",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-46",
+ "signature": "Blovice 46",
+ "parish": "Blovice",
+ "records": {
+  "Z": "1941–1946"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1941,
+   "months": "VIII",
+   "page": "5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1946,
+   "months": "VII",
+   "page": "126",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

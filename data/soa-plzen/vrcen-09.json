@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-09",
+ "signature": "Vrčeň 09",
+ "parish": "Vrčeň",
+ "records": {
+  "N": "1806–1868"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1851,
+   "months": "III",
+   "page": "109",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

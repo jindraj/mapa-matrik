@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11883",
+ "url": "https://digi.ceskearchivy.cz/11883",
+ "signature": "Volenice 13A",
+ "parish": "Volenice",
+ "records": {
+  "N": "1889–1911"
+ },
+ "points": [
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1902,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1903,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1904,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1908,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1909,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 297,
+   "type": "N",
+   "year": 1905,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 302,
+   "type": "N",
+   "year": 1907,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 306,
+   "type": "N",
+   "year": 1909,
+   "months": "IX",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

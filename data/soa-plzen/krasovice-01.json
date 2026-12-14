@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-01",
+ "signature": "Krašovice 01",
+ "parish": "Krašovice",
+ "records": {
+  "N": "1787–1828"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1790,
+   "months": "VI",
+   "page": "5",
+   "place": "Krašovice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1787,
+   "months": "IX",
+   "place": "Trnová",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1802,
+   "months": "VIII",
+   "page": "19",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1812,
+   "months": "VIII",
+   "page": "fol. 37",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1800,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1802,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1804,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1807,
+   "year_to": 1809,
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1812,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1813,
+   "months": "IX",
+   "page": "fol. 18",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1817,
+   "months": "VI",
+   "page": "20",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

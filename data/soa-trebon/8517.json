@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8517",
+ "url": "https://digi.ceskearchivy.cz/8517",
+ "signature": "Volenice 19",
+ "parish": "Volenice",
+ "records": {
+  "O": "1874–1887"
+ },
+ "points": [
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1883,
+   "months": "XI",
+   "page": "73",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

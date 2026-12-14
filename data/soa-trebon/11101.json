@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11101",
+ "url": "https://digi.ceskearchivy.cz/11101",
+ "signature": "Paračov 23A",
+ "parish": "Paračov",
+ "records": {
+  "O": "1892–1934"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1908,
+   "months": "XI",
+   "page": "27",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-21",
+ "signature": "Dolní Bělá 21",
+ "parish": "Dolní Bělá",
+ "records": {
+  "N": "1846–1885"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1846,
+   "months": "I–III",
+   "page": "1",
+   "by": "jindraj"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1846,
+   "months": "IX",
+   "page": "2",
+   "by": "jindraj"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1847,
+   "months": "VIII",
+   "page": "4–5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1848,
+   "months": "VII",
+   "page": "6",
+   "by": "jindraj"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1848,
+   "months": "VIII",
+   "place": "Mrtník",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1848,
+   "months": "X",
+   "page": "7",
+   "by": "jindraj"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1850,
+   "months": "II–III",
+   "page": "9",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1850,
+   "months": "XII",
+   "page": "11",
+   "by": "jindraj"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1851,
+   "months": "IV",
+   "page": "12",
+   "by": "jindraj"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1852,
+   "months": "IV",
+   "page": "15",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1854,
+   "months": "I",
+   "place": "Mrtník",
+   "by": "jindraj"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1854,
+   "months": "XII",
+   "page": "20",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1856,
+   "months": "IX",
+   "place": "Mrtník",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1857,
+   "months": "VIII",
+   "page": "25",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1858,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1859,
+   "months": "II",
+   "page": "fol. 28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1859,
+   "months": "VI",
+   "place": "Mrtník",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1860,
+   "months": "III",
+   "page": "30",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1862,
+   "months": "X",
+   "page": "fol. 36",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1863,
+   "year_to": 1864,
+   "months": "XII–V",
+   "page": "41",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1865,
+   "months": "V",
+   "page": "fol. 45",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1865,
+   "months": "VII",
+   "page": "fol. 46",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1865,
+   "months": "XII",
+   "page": "fol. 47",
+   "by": "jindraj"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1866,
+   "months": "VIII",
+   "page": "fol. 50",
+   "by": "jindraj"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1866,
+   "months": "IX–XI",
+   "page": "51",
+   "by": "jindraj"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1867,
+   "months": "VIII",
+   "page": "fol. 54",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1867,
+   "months": "XI",
+   "page": "55",
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1868,
+   "months": "X",
+   "page": "57",
+   "by": "jindraj"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1869,
+   "months": "XI",
+   "page": "61",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1870,
+   "months": "IV",
+   "page": "63",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1871,
+   "months": "IV",
+   "page": "64",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1871,
+   "months": "VII",
+   "page": "fol. 65",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1872,
+   "months": "III–VII",
+   "page": "69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1872,
+   "months": "X",
+   "page": "71",
+   "by": "jindraj"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1873,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1874,
+   "months": "VII–IX",
+   "page": "78",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1874,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1876,
+   "months": "VI",
+   "page": "84",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1877,
+   "months": "II",
+   "page": "87",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1877,
+   "months": "XII",
+   "page": "88",
+   "by": "jindraj"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1878,
+   "months": "I",
+   "page": "90",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1878,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1879,
+   "months": "II",
+   "page": "93",
+   "by": "jindraj"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1879,
+   "months": "IV",
+   "page": "94",
+   "by": "jindraj"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1880,
+   "months": "II",
+   "page": "96",
+   "by": "jindraj"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1880,
+   "months": "III",
+   "page": "97",
+   "by": "jindraj"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1880,
+   "months": "V",
+   "page": "99",
+   "by": "jindraj"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1881,
+   "months": "VII",
+   "page": "102",
+   "by": "jindraj"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1882,
+   "months": "IV",
+   "page": "104",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1882,
+   "months": "VI",
+   "page": "105",
+   "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1883,
+   "months": "II",
+   "page": "fol. 107",
+   "by": "jindraj"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1883,
+   "year_to": 1884,
+   "months": "X–II",
+   "page": "fol. 109",
+   "by": "jindraj"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1884,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1885,
+   "months": "III",
+   "page": "114",
+   "by": "jindraj"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1861,
+   "months": "I",
+   "page": "fol. 117",
+   "by": "jindraj"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1862,
+   "months": "II–III",
+   "page": "123",
+   "by": "jindraj"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1862,
+   "months": "V",
+   "page": "124",
+   "by": "jindraj"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1864,
+   "months": "VII",
+   "page": "136",
+   "place": "Loza",
+   "by": "jindraj"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1864,
+   "months": "VIII–IX",
+   "page": "137",
+   "by": "jindraj"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1865,
+   "months": "XI",
+   "page": "144",
+   "by": "jindraj"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1866,
+   "months": "XI",
+   "page": "148",
+   "by": "jindraj"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1867,
+   "months": "II",
+   "page": "149",
+   "by": "jindraj"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1869,
+   "months": "III",
+   "page": "158",
+   "by": "jindraj"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1869,
+   "months": "IX–X",
+   "page": "161",
+   "by": "jindraj"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1872,
+   "months": "V",
+   "page": "fol. 173",
+   "by": "jindraj"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1874,
+   "months": "VII",
+   "page": "184",
+   "by": "jindraj"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1875,
+   "months": "I",
+   "page": "187",
+   "by": "jindraj"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1875,
+   "months": "XII",
+   "page": "191",
+   "by": "jindraj"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1876,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1876,
+   "months": "VIII",
+   "page": "195",
+   "by": "jindraj"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1876,
+   "months": "IX",
+   "page": "195–196",
+   "by": "jindraj"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1877,
+   "months": "X",
+   "page": "201",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

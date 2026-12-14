@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zebnice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/zebnice-04",
+ "signature": "Žebnice 04",
+ "parish": "Žebnice",
+ "records": {
+  "N": "1741–1780",
+  "O": "1741–1780",
+  "Z": "1741–1780"
+ },
+ "points": [
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1744,
+   "months": "XI",
+   "page": "369",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

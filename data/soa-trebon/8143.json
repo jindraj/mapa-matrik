@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8143",
+ "url": "https://digi.ceskearchivy.cz/8143",
+ "signature": "Vacov 7",
+ "parish": "Vacov",
+ "records": {
+  "N": "1808–1842"
+ },
+ "points": [
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1813,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1821,
+   "year_to": 1822,
+   "months": "VII–IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1827,
+   "months": "III",
+   "page": "217",
+   "by": "jindraj"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1829,
+   "months": "III",
+   "page": "219",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

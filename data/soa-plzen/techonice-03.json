@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "techonice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/techonice-03",
+ "signature": "Těchonice 03",
+ "parish": "Těchonice",
+ "records": {
+  "Z": "1787–1832"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1801,
+   "months": "VIII",
+   "page": "11",
+   "by": "jindraj"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1809,
+   "months": "V",
+   "page": "23",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

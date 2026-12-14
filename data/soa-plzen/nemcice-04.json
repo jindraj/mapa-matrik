@@ -1,0 +1,210 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-04",
+ "signature": "Němčice 04",
+ "parish": "Němčice",
+ "records": {
+  "N": "1767–1801"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1771,
+   "months": "VI",
+   "page": "53",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1771,
+   "months": "IX",
+   "page": "55",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1773,
+   "months": "IX",
+   "page": "64",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1774,
+   "months": "III",
+   "page": "70",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1775,
+   "months": "V",
+   "page": "77",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1776,
+   "months": "II",
+   "page": "80",
+   "by": "jindraj"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1776,
+   "months": "X",
+   "page": "86",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1777,
+   "months": "XII",
+   "page": "92",
+   "by": "jindraj"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1778,
+   "months": "VII",
+   "page": "96",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1779,
+   "months": "V",
+   "page": "102",
+   "by": "jindraj"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1780,
+   "months": "XII",
+   "page": "111",
+   "by": "jindraj"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1781,
+   "months": "II",
+   "page": "113",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1783,
+   "months": "VII",
+   "page": "128",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1786,
+   "months": "I",
+   "page": "139",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1788,
+   "months": "I",
+   "page": "141",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1788,
+   "months": "V",
+   "page": "142",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1789,
+   "months": "X",
+   "page": "144",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1792,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1793,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1795,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1796,
+   "months": "XII",
+   "page": "159",
+   "by": "jindraj"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1798,
+   "months": "I–IV",
+   "page": "162",
+   "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1799,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1801,
+   "months": "XII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

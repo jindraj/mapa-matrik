@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "potvorov-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/potvorov-07",
+ "signature": "Potvorov 07",
+ "parish": "Potvorov",
+ "records": {
+  "N": "1821–1821",
+  "Z": "1821–1821"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1821,
+   "months": "XII",
+   "page": "213–214",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

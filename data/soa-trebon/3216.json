@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3216",
+ "url": "https://digi.ceskearchivy.cz/3216",
+ "signature": "Dobrš 14",
+ "parish": "Dobrš",
+ "records": {
+  "O": "1784–1803"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1786,
+   "months": "XI",
+   "page": "23",
+   "place": "Drážov",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1796,
+   "months": "I",
+   "page": "75",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1792,
+   "months": "I",
+   "page": "44",
+   "place": "Dřešínek",
+   "by": "jindraj"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1788,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1788,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1798,
+   "months": "X",
+   "page": "187",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1797,
+   "months": "II",
+   "place": "Zálesí",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

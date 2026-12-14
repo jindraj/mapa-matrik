@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-04",
+ "signature": "Krašovice 04",
+ "parish": "Krašovice",
+ "records": {
+  "O": "1788–1821"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1813,
+   "months": "III",
+   "page": "38",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1818,
+   "months": "I",
+   "page": "40",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

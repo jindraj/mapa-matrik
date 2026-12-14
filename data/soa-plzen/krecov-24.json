@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-24",
+ "signature": "Křečov 24",
+ "parish": "Křečov",
+ "records": {
+  "N": "1902–1919"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1903,
+   "year_to": 1904,
+   "months": "XII–I",
+   "page": "fol. 11",
+   "by": "jindraj"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1904,
+   "months": "VII–VIII",
+   "page": "fol. 16",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1905,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1908,
+   "months": "V",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

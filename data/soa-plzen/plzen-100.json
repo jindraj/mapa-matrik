@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-100",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-100",
+ "signature": "Plzeň 100",
+ "parish": "Plzeň",
+ "records": {
+  "O": "1920–1920"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1920,
+   "months": "XI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

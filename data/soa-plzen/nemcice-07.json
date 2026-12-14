@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-07",
+ "signature": "Němčice 07",
+ "parish": "Němčice",
+ "records": {
+  "N": "1856–1866"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1861,
+   "months": "V",
+   "page": "189",
+   "by": "jindraj"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1862,
+   "months": "VIII",
+   "page": "224",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

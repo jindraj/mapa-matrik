@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-17",
+ "signature": "Krašovice 17",
+ "parish": "Krašovice",
+ "records": {
+  "N": "1876–1920",
+  "Z": "1876–1920"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1896,
+   "months": "VIII",
+   "page": "54",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1914,
+   "months": "I",
+   "page": "101",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

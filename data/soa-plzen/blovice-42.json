@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-42",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-42",
+ "signature": "Blovice 42",
+ "parish": "Blovice",
+ "records": {
+  "N": "1900–1908"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1900,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1902,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1904,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1906,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 313,
+   "type": "N",
+   "year": 1908,
+   "months": "XII",
+   "page": "fol. 308",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

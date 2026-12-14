@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2967",
+ "url": "https://digi.ceskearchivy.cz/2967",
+ "signature": "Čestice 23",
+ "parish": "Čestice",
+ "records": {
+  "O": "1858–1887"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1886,
+   "months": "VI",
+   "page": "67",
+   "by": "jindraj"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1869,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1872,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1873,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1873,
+   "year_to": 1874,
+   "months": "XI–IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1876,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1884,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

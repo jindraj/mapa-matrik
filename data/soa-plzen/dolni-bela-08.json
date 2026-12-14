@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-08",
+ "signature": "Dolní Bělá 08",
+ "parish": "Dolní Bělá",
+ "records": {
+  "N": "1841–1860"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1852,
+   "months": "II",
+   "page": "fol. 44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1854,
+   "months": "XI",
+   "page": "fol. 57",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1856,
+   "months": "VI",
+   "page": "fol. 64",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1857,
+   "months": "XI",
+   "page": "fol. 69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1859,
+   "months": "VIII",
+   "page": "fol. 77",
+   "place": "Loza",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1859,
+   "months": "XII",
+   "page": "fol. 79",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

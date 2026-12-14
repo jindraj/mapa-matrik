@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9749",
+ "url": "https://digi.ceskearchivy.cz/9749",
+ "signature": "Dobrš 17A",
+ "parish": "Dobrš",
+ "records": {
+  "O": "1920–1949"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1921,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1922,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1923,
+   "months": "XI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

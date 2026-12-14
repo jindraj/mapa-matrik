@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-25",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-25",
+ "signature": "Dolní Bělá 25",
+ "parish": "Dolní Bělá",
+ "records": {
+  "O": "1908–1925"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1924,
+   "months": "IV–VI",
+   "page": "fol. 21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1925,
+   "months": "II",
+   "page": "fol. 37",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1908,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1910,
+   "months": "XI",
+   "page": "fol. 73",
+   "by": "jindraj"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1912,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1912,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1912,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1915,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1919,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1916,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1918,
+   "year_to": 1919,
+   "months": "X–VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1920,
+   "year_to": 1921,
+   "months": "VII–VI",
+   "page": "93",
+   "by": "jindraj"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1924,
+   "months": "II",
+   "page": "96",
+   "by": "jindraj"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1925,
+   "months": "II",
+   "page": "fol. 97",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

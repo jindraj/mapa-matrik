@@ -1,0 +1,172 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-31",
+ "signature": "Dolní Bělá 31",
+ "parish": "Dolní Bělá",
+ "records": {
+  "O": "1927–1949"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1927,
+   "months": "I",
+   "page": "fol. 1",
+   "by": "jindraj"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1927,
+   "months": "VI",
+   "page": "fol. 2",
+   "by": "jindraj"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1928,
+   "months": "II",
+   "page": "fol. 7",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1928,
+   "months": "VII",
+   "page": "fol. 9",
+   "by": "jindraj"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1928,
+   "months": "VII",
+   "page": "fol. 10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1929,
+   "months": "XI",
+   "page": "fol. 14",
+   "by": "jindraj"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1929,
+   "months": "XI",
+   "page": "fol. 15",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1930,
+   "months": "V–VI",
+   "page": "fol. 19",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1930,
+   "months": "IX",
+   "page": "fol. 20",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1931,
+   "months": "IV",
+   "page": "fol. 23",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1931,
+   "months": "VII",
+   "page": "fol. 24",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1931,
+   "months": "IX–XII",
+   "page": "fol. 25",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1932,
+   "months": "X",
+   "page": "fol. 28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1933,
+   "months": "II",
+   "page": "fol. 30",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1933,
+   "months": "VII",
+   "page": "fol. 31",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1934,
+   "months": "II",
+   "page": "fol. 33",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1934,
+   "months": "VI",
+   "page": "fol. 34",
+   "by": "jindraj"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1934,
+   "months": "VII–IX",
+   "page": "fol. 35",
+   "by": "jindraj"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1935,
+   "months": "III",
+   "page": "fol. 36",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2946",
+ "url": "https://digi.ceskearchivy.cz/2946",
+ "signature": "Čestice 2",
+ "parish": "Čestice",
+ "records": {
+  "N": "1705–1725",
+  "O": "1705–1725",
+  "Z": "1705–1725"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1720,
+   "months": "IV",
+   "page": "819",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

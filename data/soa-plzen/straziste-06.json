@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "straziste-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/straziste-06",
+ "signature": "Strážiště 06",
+ "parish": "Strážiště",
+ "records": {
+  "O": "1801–1839"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1805,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1815,
+   "months": "XI",
+   "page": "4",
+   "by": "jindraj"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1822,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1824,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1813,
+   "months": "XI",
+   "page": "77",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1832,
+   "months": "XI",
+   "page": "90",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1837,
+   "months": "X",
+   "page": "94",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

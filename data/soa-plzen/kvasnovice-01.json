@@ -34,6 +34,14 @@
    "by": "pe-pan"
   },
   {
+   "scan": 10,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "page": "14",
+   "by": "jindraj"
+  },
+  {
    "scan": 11,
    "type": "N",
    "year": 1742,
@@ -192,6 +200,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

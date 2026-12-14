@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-06",
+ "signature": "Dolní Bělá 06",
+ "parish": "Dolní Bělá",
+ "records": {
+  "N": "1841–1860"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1848,
+   "months": "IV",
+   "page": "42",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

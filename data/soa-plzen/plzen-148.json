@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plzen-148",
+ "url": "https://www.portafontium.eu/register/soap-pn/plzen-148",
+ "signature": "Plzeň 148",
+ "parish": "Plzeň",
+ "records": {
+  "Z": "1946–1946"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1946,
+   "months": "II",
+   "page": "fol. 12",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

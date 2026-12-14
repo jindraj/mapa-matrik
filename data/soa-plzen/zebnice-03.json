@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zebnice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/zebnice-03",
+ "signature": "Žebnice 03",
+ "parish": "Žebnice",
+ "records": {
+  "N": "1692–1741"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1701,
+   "months": "IX",
+   "page": "28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1702,
+   "months": "XII",
+   "page": "32",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1705,
+   "months": "IV",
+   "page": "39",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1707,
+   "months": "V",
+   "page": "46",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1711,
+   "months": "XII",
+   "page": "57",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

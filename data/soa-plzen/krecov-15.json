@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-15",
+ "signature": "Křečov 15",
+ "parish": "Křečov",
+ "records": {
+  "Z": "1809–1844"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1812,
+   "months": "V",
+   "page": "3",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1837,
+   "months": "I",
+   "page": "16",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1816,
+   "months": "V",
+   "page": "49",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1823,
+   "months": "IV",
+   "page": "57",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1825,
+   "months": "II",
+   "page": "59",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1826,
+   "months": "IV",
+   "page": "62",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1832,
+   "months": "VII–VIII",
+   "page": "70",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1834,
+   "months": "VI–VIII",
+   "page": "72",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1836,
+   "months": "II–VIII",
+   "page": "76",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1837,
+   "months": "I–II",
+   "page": "80",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1837,
+   "months": "XII",
+   "page": "84",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1824,
+   "months": "I",
+   "page": "267",
+   "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1825,
+   "months": "X",
+   "page": "268",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

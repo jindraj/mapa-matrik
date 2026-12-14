@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2948",
+ "url": "https://digi.ceskearchivy.cz/2948",
+ "signature": "Čestice 4",
+ "parish": "Čestice",
+ "records": {
+  "N": "1749–1764",
+  "O": "1749–1764",
+  "Z": "1749–1764"
+ },
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1758,
+   "months": "VII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

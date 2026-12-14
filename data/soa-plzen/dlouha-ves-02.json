@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dlouha-ves-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/dlouha-ves-02",
+ "signature": "Dlouhá Ves 02",
+ "parish": "Dlouhá Ves",
+ "records": {
+  "N": "1722–1784",
+  "O": "1722–1784",
+  "Z": "1722–1784"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1759,
+   "months": "XI",
+   "page": "97",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1763,
+   "months": "II",
+   "page": "106",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1764,
+   "months": "III",
+   "page": "111",
+   "by": "jindraj"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1766,
+   "months": "V",
+   "page": "115",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1768,
+   "months": "IX",
+   "page": "118",
+   "by": "jindraj"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1763,
+   "months": "III",
+   "page": "301",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -16,12 +16,37 @@
    "year": 1842,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1841,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1844,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1846,
+   "months": "XI",
+   "by": "jindraj"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

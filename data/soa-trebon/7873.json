@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7873",
+ "url": "https://digi.ceskearchivy.cz/7873",
+ "signature": "Tábor 20",
+ "parish": "Tábor",
+ "records": {
+  "N": "1872–1880"
+ },
+ "points": [
+  {
+   "scan": 451,
+   "type": "N",
+   "year": 1879,
+   "months": "IV",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

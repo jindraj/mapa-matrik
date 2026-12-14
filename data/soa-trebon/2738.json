@@ -11,6 +11,14 @@
  },
  "points": [
   {
+   "scan": 270,
+   "type": "N",
+   "year": 1874,
+   "months": "I",
+   "page": "fol. 269",
+   "by": "jindraj"
+  },
+  {
    "scan": 426,
    "type": "N",
    "year": 1875,
@@ -22,6 +30,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

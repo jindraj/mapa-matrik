@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-14",
+ "signature": "Křečov 14",
+ "parish": "Křečov",
+ "records": {
+  "O": "1866–1890"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1866,
+   "months": "II",
+   "page": "fol. 2",
+   "by": "jindraj"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1867,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1868,
+   "months": "II",
+   "page": "12",
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1872,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1872,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1876,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1880,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1881,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1883,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1889,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

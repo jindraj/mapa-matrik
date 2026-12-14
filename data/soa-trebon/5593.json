@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5593",
+ "url": "https://digi.ceskearchivy.cz/5593",
+ "signature": "Mirotice 13",
+ "parish": "Mirotice",
+ "records": {
+  "O": "1771–1835"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1780,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

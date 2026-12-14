@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dobrany-41",
+ "url": "https://www.portafontium.eu/register/soap-pn/dobrany-41",
+ "signature": "Dobřany 41 (Z 1897–1913",
+ "parish": "Dobřany 41 (Z 1897–1913",
+ "records": {
+  "Z": "1897–1913"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1898,
+   "months": "IV",
+   "page": "46",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

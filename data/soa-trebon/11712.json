@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11712",
+ "url": "https://digi.ceskearchivy.cz/11712",
+ "signature": "Vacov 29C",
+ "parish": "Vacov",
+ "records": {
+  "O": "1905–1944"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1922,
+   "months": "II",
+   "page": "18",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

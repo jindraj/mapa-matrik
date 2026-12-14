@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "polen-10",
+ "url": "https://www.portafontium.eu/register/soap-kt/polen-10",
+ "signature": "Poleň 10",
+ "parish": "Poleň",
+ "records": {
+  "N": "1819–1852",
+  "O": "1819–1852",
+  "Z": "1819–1852"
+ },
+ "points": [
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1835,
+   "months": "IV",
+   "page": "fol. 143",
+   "by": "jindraj"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1838,
+   "months": "IX",
+   "page": "fol. 146",
+   "by": "jindraj"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1842,
+   "months": "VII",
+   "page": "fol. 150",
+   "by": "jindraj"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1845,
+   "months": "III",
+   "page": "fol. 153",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

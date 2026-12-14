@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2965",
+ "url": "https://digi.ceskearchivy.cz/2965",
+ "signature": "Čestice 21",
+ "parish": "Čestice",
+ "records": {
+  "O": "1784–1831"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1790,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1804,
+   "page": "140",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1807,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1811,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1812,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1819,
+   "months": "II",
+   "page": "619",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1823,
+   "months": "X",
+   "page": "73",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1825,
+   "months": "XI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

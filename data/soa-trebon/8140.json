@@ -19,6 +19,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 183,
+   "type": "N",
+   "year": 1749,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
    "scan": 366,
    "type": "O",
    "year": 1755,
@@ -30,6 +37,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

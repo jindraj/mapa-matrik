@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-12",
+ "signature": "Manětín 12",
+ "parish": "Manětín",
+ "records": {
+  "O": "1842–1852"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1852,
+   "months": "II",
+   "page": "8",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1846,
+   "months": "I",
+   "page": "5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1844,
+   "months": "X",
+   "page": "4",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1842,
+   "months": "VI",
+   "page": "2",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

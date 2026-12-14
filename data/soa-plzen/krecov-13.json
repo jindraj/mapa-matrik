@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-13",
+ "signature": "Křečov 13",
+ "parish": "Křečov",
+ "records": {
+  "O": "1849–1860"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1849,
+   "months": "I",
+   "page": "25–26",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1849,
+   "months": "X",
+   "page": "fol. 51",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1851,
+   "months": "VII",
+   "page": "81–82",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1854,
+   "months": "II",
+   "page": "107–108",
+   "by": "jindraj"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1856,
+   "months": "XI",
+   "page": "fol. 121",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1858,
+   "months": "VII",
+   "page": "135–136",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1859,
+   "months": "II",
+   "page": "143–144",
+   "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1860,
+   "months": "II",
+   "page": "151–152",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1860,
+   "months": "XI",
+   "page": "159",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

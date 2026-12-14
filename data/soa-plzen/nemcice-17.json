@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-17",
+ "signature": "Němčice 17",
+ "parish": "Němčice",
+ "records": {
+  "O": "1878–1916"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1878,
+   "months": "X",
+   "page": "7–8",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

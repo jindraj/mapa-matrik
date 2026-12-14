@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-21",
+ "signature": "Vrčeň 21",
+ "parish": "Vrčeň",
+ "records": {
+  "O": "1899–1922"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1914,
+   "months": "VI",
+   "page": "fol. 69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1899,
+   "months": "IV",
+   "page": "fol. 141",
+   "by": "jindraj"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1904,
+   "months": "X",
+   "page": "fol. 146",
+   "by": "jindraj"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1905,
+   "months": "XI",
+   "page": "fol. 149",
+   "by": "jindraj"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1908,
+   "months": "X",
+   "page": "fol. 154",
+   "by": "jindraj"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1922,
+   "months": "IV",
+   "page": "fol. 173",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9608",
+ "url": "https://digi.ceskearchivy.cz/9608",
+ "signature": "Čestice 14A",
+ "parish": "Čestice",
+ "records": {
+  "N": "1840–1923"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1848,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1850,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1853,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1856,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1858,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1860,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1871,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1874,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1876,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1878,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1881,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1882,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1884,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1887,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1891,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1893,
+   "months": "VIII",
+   "page": "40",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1893,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1896,
+   "months": "III",
+   "page": "44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1898,
+   "months": "IV",
+   "page": "47",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1900,
+   "months": "VI",
+   "page": "51",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1920,
+   "year_to": 1921,
+   "months": "VIII–IV",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

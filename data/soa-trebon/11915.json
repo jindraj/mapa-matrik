@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11915",
+ "url": "https://digi.ceskearchivy.cz/11915",
+ "signature": "Volyně 32A",
+ "parish": "Volyně",
+ "records": {
+  "N": "1814–1914"
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1883,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1886,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1888,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1891,
+   "months": "VI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

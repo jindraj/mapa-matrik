@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-19",
+ "signature": "Němčice 19",
+ "parish": "Němčice",
+ "records": {
+  "N": "1909–1909"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1909,
+   "months": "VIII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

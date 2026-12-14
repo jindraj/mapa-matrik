@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2966",
+ "url": "https://digi.ceskearchivy.cz/2966",
+ "signature": "Čestice 22",
+ "parish": "Čestice",
+ "records": {
+  "O": "1832–1858"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1833,
+   "months": "I",
+   "page": "58",
+   "by": "jindraj"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1835,
+   "months": "VII",
+   "page": "58–59",
+   "by": "jindraj"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1840,
+   "year_to": 1841,
+   "months": "II–XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1842,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1851,
+   "months": "IX",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "647676",
+ "url": "https://digi.ceskearchivy.cz/647676",
+ "signature": "Čestice 23A",
+ "parish": "Čestice",
+ "records": {
+  "O": "1888–1946"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1888,
+   "year_to": 1889,
+   "months": "II",
+   "page": "161",
+   "by": "jindraj"
+  },
+  {
+   "scan": 146,
+   "type": "O",
+   "year": 1890,
+   "months": "II",
+   "page": "163",
+   "by": "jindraj"
+  },
+  {
+   "scan": 147,
+   "type": "O",
+   "year": 1892,
+   "months": "XI",
+   "page": "164",
+   "by": "jindraj"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1894,
+   "months": "I–IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1904,
+   "months": "II",
+   "page": "171",
+   "by": "jindraj"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1905,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1909,
+   "months": "II",
+   "page": "175",
+   "by": "jindraj"
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1910,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1920,
+   "months": "II",
+   "page": "185",
+   "by": "jindraj"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1923,
+   "by": "jindraj"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1923,
+   "by": "jindraj"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1925,
+   "by": "jindraj"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1926,
+   "by": "jindraj"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1927,
+   "by": "jindraj"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1934,
+   "by": "jindraj"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1934,
+   "by": "jindraj"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1941,
+   "by": "jindraj"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1889,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1889,
+   "months": "III",
+   "place": "Jetišov",
+   "by": "jindraj"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1909,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1914,
+   "year_to": 1920,
+   "by": "jindraj"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1921,
+   "months": "I",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

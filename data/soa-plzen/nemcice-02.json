@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-02",
+ "signature": "Němčice 02",
+ "parish": "Němčice",
+ "records": {
+  "N": "1690–1733",
+  "O": "1690–1733",
+  "Z": "1690–1733"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1730,
+   "months": "III",
+   "page": "247",
+   "by": "jindraj"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1731,
+   "months": "III",
+   "page": "251",
+   "by": "jindraj"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1732,
+   "months": "III",
+   "page": "257",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

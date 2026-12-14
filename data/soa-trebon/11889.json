@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11889",
+ "url": "https://digi.ceskearchivy.cz/11889",
+ "signature": "Volenice 28A",
+ "parish": "Volenice",
+ "records": {
+  "Z": "1908–1940"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1909,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1915,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1916,
+   "months": "V",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-30",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-30",
+ "signature": "Blovice 30",
+ "parish": "Blovice",
+ "records": {
+  "Z": "1852–1852"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1852,
+   "months": "VII",
+   "page": "114",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

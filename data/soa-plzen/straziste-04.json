@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "straziste-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/straziste-04",
+ "signature": "Strážiště 04",
+ "parish": "Strážiště",
+ "records": {
+  "Z": "1788–1804"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "IV–V",
+   "page": "2",
+   "by": "jindraj"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1800,
+   "months": "III",
+   "page": "3",
+   "by": "jindraj"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1804,
+   "months": "III",
+   "page": "5",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

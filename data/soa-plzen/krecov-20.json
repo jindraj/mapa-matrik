@@ -1,0 +1,212 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-20",
+ "signature": "Křečov 20",
+ "parish": "Křečov",
+ "records": {
+  "Z": "1868–1901"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1869,
+   "months": "I",
+   "page": "fol. 11",
+   "by": "jindraj"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1876,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1877,
+   "months": "III",
+   "page": "fol. 47",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1878,
+   "months": "II–III",
+   "page": "fol. 52",
+   "by": "jindraj"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1880,
+   "months": "II",
+   "page": "61",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1880,
+   "months": "XII",
+   "page": "fol. 65",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1885,
+   "months": "III",
+   "page": "fol. 85",
+   "by": "jindraj"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1886,
+   "months": "I",
+   "page": "fol. 88",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1886,
+   "months": "VI",
+   "page": "91",
+   "by": "jindraj"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1887,
+   "months": "VII",
+   "page": "fol. 94",
+   "by": "jindraj"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1888,
+   "months": "I",
+   "page": "fol. 96",
+   "by": "jindraj"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1888,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1888,
+   "months": "VIII–IX",
+   "page": "fol. 100",
+   "by": "jindraj"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1889,
+   "months": "IV",
+   "page": "fol. 102",
+   "by": "jindraj"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1890,
+   "months": "IV",
+   "page": "108",
+   "by": "jindraj"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1890,
+   "months": "VII",
+   "page": "fol. 109",
+   "by": "jindraj"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1891,
+   "months": "I",
+   "page": "110",
+   "by": "jindraj"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1892,
+   "months": "VII",
+   "page": "fol. 116",
+   "by": "jindraj"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1894,
+   "months": "III",
+   "page": "fol. 120",
+   "by": "jindraj"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1895,
+   "months": "III",
+   "page": "122",
+   "by": "jindraj"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1895,
+   "months": "XII",
+   "page": "123",
+   "by": "jindraj"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1897,
+   "months": "V",
+   "page": "fol. 126",
+   "by": "jindraj"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1897,
+   "months": "X",
+   "page": "fol. 128",
+   "by": "jindraj"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1898,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

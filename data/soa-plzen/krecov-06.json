@@ -1,0 +1,383 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-06",
+ "signature": "Křečov 06",
+ "parish": "Křečov",
+ "records": {
+  "N": "1809–1845"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1817,
+   "months": "IX",
+   "page": "10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1821,
+   "months": "V",
+   "page": "14",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1826,
+   "year_to": 1828,
+   "page": "18",
+   "by": "jindraj"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1831,
+   "months": "VIII",
+   "page": "22",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "V–IV",
+   "page": "142",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1816,
+   "months": "I",
+   "page": "150",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1817,
+   "months": "VI",
+   "page": "153",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1817,
+   "months": "VIII",
+   "page": "154",
+   "by": "jindraj"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1818,
+   "months": "II",
+   "page": "156",
+   "by": "jindraj"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1819,
+   "months": "XI",
+   "page": "159",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1820,
+   "months": "II",
+   "page": "160",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1821,
+   "months": "III",
+   "page": "162",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1823,
+   "months": "I",
+   "page": "165",
+   "by": "jindraj"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1823,
+   "months": "V",
+   "page": "166",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1824,
+   "months": "X",
+   "page": "169",
+   "by": "jindraj"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1825,
+   "months": "II",
+   "page": "170",
+   "by": "jindraj"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1825,
+   "months": "XI",
+   "page": "172",
+   "by": "jindraj"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1827,
+   "months": "III",
+   "page": "175",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1828,
+   "months": "I",
+   "page": "179",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1828,
+   "months": "VI",
+   "page": "180",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1829,
+   "months": "X",
+   "page": "185",
+   "by": "jindraj"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1830,
+   "months": "I–III",
+   "page": "187",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1830,
+   "months": "XI–XII",
+   "page": "189",
+   "by": "jindraj"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1832,
+   "months": "II",
+   "page": "194",
+   "by": "jindraj"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1832,
+   "months": "VII",
+   "page": "198",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1833,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1834,
+   "months": "IV",
+   "page": "204",
+   "by": "jindraj"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1835,
+   "months": "III–VI",
+   "page": "209",
+   "by": "jindraj"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1835,
+   "months": "IX",
+   "page": "210",
+   "by": "jindraj"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1836,
+   "months": "IX",
+   "page": "215",
+   "by": "jindraj"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1837,
+   "months": "VII",
+   "page": "217",
+   "by": "jindraj"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1837,
+   "year_to": 1838,
+   "months": "X–II",
+   "page": "219",
+   "by": "jindraj"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1839,
+   "months": "I",
+   "page": "224",
+   "by": "jindraj"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1840,
+   "months": "V",
+   "page": "231",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1840,
+   "months": "VIII",
+   "page": "232–233",
+   "by": "jindraj"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1841,
+   "months": "X",
+   "page": "240–241",
+   "by": "jindraj"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1842,
+   "months": "I",
+   "page": "244–245",
+   "by": "jindraj"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1842,
+   "months": "V",
+   "page": "246–247",
+   "by": "jindraj"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1844,
+   "months": "XI–XII",
+   "page": "266",
+   "by": "jindraj"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1845,
+   "months": "IV",
+   "page": "270–271",
+   "by": "jindraj"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1845,
+   "months": "V–VI",
+   "page": "272–273",
+   "by": "jindraj"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1845,
+   "months": "IX",
+   "page": "276–277",
+   "by": "jindraj"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1828,
+   "months": "I",
+   "page": "524",
+   "by": "jindraj"
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1836,
+   "months": "XI",
+   "page": "539",
+   "by": "jindraj"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1825,
+   "page": "565",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

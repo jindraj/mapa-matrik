@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-33",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-33",
+ "signature": "Manětín 33",
+ "parish": "Manětín",
+ "records": {
+  "O": "1880–1949"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1886,
+   "months": "III",
+   "page": "fol. 5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1894,
+   "months": "XI",
+   "page": "fol. 13",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

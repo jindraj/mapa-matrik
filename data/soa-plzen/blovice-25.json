@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-25",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-25",
+ "signature": "Blovice 25",
+ "parish": "Blovice",
+ "records": {
+  "O": "1853–1864"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1853,
+   "months": "XI",
+   "page": "100",
+   "by": "jindraj"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1864,
+   "months": "XI",
+   "page": "fol. 262",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

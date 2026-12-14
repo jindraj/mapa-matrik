@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsice-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsice-07",
+ "signature": "Horšice 07",
+ "parish": "Horšice",
+ "records": {
+  "O": "1807–1840"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1836,
+   "months": "I",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

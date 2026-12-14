@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-05",
+ "signature": "Krašovice 05",
+ "parish": "Krašovice",
+ "records": {
+  "O": "1818–1855"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1827,
+   "months": "V",
+   "page": "25",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1845,
+   "months": "I",
+   "page": "30",
+   "place": "Bučí",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1849,
+   "months": "VI",
+   "page": "33",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1854,
+   "months": "XI",
+   "page": "34",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

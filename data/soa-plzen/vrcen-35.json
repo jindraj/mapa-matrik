@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-35",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-35",
+ "signature": "Vrčeň 35",
+ "parish": "Vrčeň",
+ "records": {
+  "Z": "1925–1941"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1941,
+   "months": "X",
+   "page": "fol. 76",
+   "by": "jindraj"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1925,
+   "months": "VI",
+   "page": "fol. 170",
+   "by": "jindraj"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1926,
+   "months": "XII",
+   "page": "fol. 171",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

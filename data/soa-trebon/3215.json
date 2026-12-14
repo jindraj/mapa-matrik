@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3215",
+ "url": "https://digi.ceskearchivy.cz/3215",
+ "signature": "Dobrš 13",
+ "parish": "Dobrš",
+ "records": {
+  "O": "1698–1784"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1751,
+   "months": "I",
+   "page": "68",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1752,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1767,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1767,
+   "months": "XI",
+   "page": "114",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1774,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1777,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1778,
+   "months": "X",
+   "page": "141",
+   "by": "jindraj"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1780,
+   "months": "VII–X",
+   "page": "146",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

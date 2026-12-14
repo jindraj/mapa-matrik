@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7906",
+ "url": "https://digi.ceskearchivy.cz/7906",
+ "signature": "Tábor 53",
+ "parish": "Tábor",
+ "records": {
+  "Z": "1902–1908"
+ },
+ "points": [
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1907,
+   "months": "VIII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

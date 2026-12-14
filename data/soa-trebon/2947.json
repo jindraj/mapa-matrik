@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2947",
+ "url": "https://digi.ceskearchivy.cz/2947",
+ "signature": "Čestice 3",
+ "parish": "Čestice",
+ "records": {
+  "N": "1725–1749",
+  "O": "1725–1749",
+  "Z": "1725–1749"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1745,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1747,
+   "months": "X",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

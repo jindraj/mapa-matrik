@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-22",
+ "signature": "Dolní Bělá 22",
+ "parish": "Dolní Bělá",
+ "records": {
+  "N": "1878–1903"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1878,
+   "months": "XI",
+   "page": "3",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1883,
+   "months": "IV",
+   "page": "20",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1885,
+   "months": "VI",
+   "page": "29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1887,
+   "months": "III",
+   "page": "40",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1889,
+   "months": "X",
+   "page": "50",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1893,
+   "months": "XII",
+   "page": "62",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

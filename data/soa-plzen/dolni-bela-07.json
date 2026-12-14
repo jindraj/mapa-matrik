@@ -1,0 +1,164 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-07",
+ "signature": "Dolní Bělá 07",
+ "parish": "Dolní Bělá",
+ "records": {
+  "N": "1841–1863"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1842,
+   "months": "VIII",
+   "page": "fol. 4",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1846,
+   "months": "VIII",
+   "page": "fol. 29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1847,
+   "months": "X",
+   "page": "34",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1848,
+   "months": "XI–XII",
+   "page": "41",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1849,
+   "months": "II",
+   "page": "fol. 43",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1849,
+   "months": "XII",
+   "page": "45",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1850,
+   "months": "I",
+   "page": "fol. 46",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1850,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1851,
+   "months": "II",
+   "page": "fol. 53",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1852,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1852,
+   "months": "X",
+   "page": "62",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1853,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1854,
+   "months": "VII",
+   "page": "fol. 74",
+   "by": "jindraj"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1855,
+   "months": "XI",
+   "page": "fol. 81",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1856,
+   "months": "I",
+   "page": "83",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1860,
+   "months": "IX",
+   "page": "fol. 104",
+   "by": "jindraj"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1862,
+   "months": "III",
+   "page": "112",
+   "by": "jindraj"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1862,
+   "months": "VI",
+   "page": "114",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

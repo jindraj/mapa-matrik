@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8142",
+ "url": "https://digi.ceskearchivy.cz/8142",
+ "signature": "Vacov 6",
+ "parish": "Vacov",
+ "records": {
+  "N": "1784–1791"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1784,
+   "months": "XII",
+   "page": "50",
+   "by": "jindraj"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1791,
+   "months": "VIII",
+   "page": "288",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

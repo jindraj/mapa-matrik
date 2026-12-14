@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-19",
+ "signature": "Klatovy 19",
+ "parish": "Klatovy",
+ "records": {
+  "O": "1819–1851"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1835,
+   "months": "II",
+   "page": "33–34",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

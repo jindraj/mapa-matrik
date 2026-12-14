@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-32",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-32",
+ "signature": "Dolní Bělá 32",
+ "parish": "Dolní Bělá",
+ "records": {
+  "Z": "1932–1949"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1932,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1932,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1933,
+   "months": "XII",
+   "page": "7",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1941,
+   "months": "VII–VIII",
+   "page": "35",
+   "by": "jindraj"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1949,
+   "months": "XI",
+   "page": "74",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

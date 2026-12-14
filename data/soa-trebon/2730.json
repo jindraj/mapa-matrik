@@ -16,12 +16,32 @@
    "year": 1835,
    "year_to": 1844,
    "by": "schranka"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1839,
+   "months": "XII",
+   "page": "fol. 196",
+   "by": "jindraj"
+  },
+  {
+   "scan": 294,
+   "type": "N",
+   "year": 1841,
+   "months": "VII",
+   "page": "fol. 294",
+   "by": "jindraj"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-28"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

@@ -1,0 +1,82 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-24",
+ "signature": "Dolní Bělá 24",
+ "parish": "Dolní Bělá",
+ "records": {
+  "O": "1887–1919"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1905,
+   "months": "XI",
+   "page": "30",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1901,
+   "months": "VI",
+   "page": "fol. 40",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1903,
+   "months": "I",
+   "page": "fol. 46",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1889,
+   "months": "III",
+   "page": "47",
+   "place": "Loza",
+   "by": "jindraj"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "place": "Mrtník",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1899,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1903,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1906,
+   "months": "IX",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

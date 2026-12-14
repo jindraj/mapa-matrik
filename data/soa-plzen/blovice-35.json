@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-35",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-35",
+ "signature": "Blovice 35",
+ "parish": "Blovice",
+ "records": {
+  "O": "1879–1879"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1879,
+   "months": "II",
+   "page": "126",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5586",
+ "url": "https://digi.ceskearchivy.cz/5586",
+ "signature": "Mirotice 5",
+ "parish": "Mirotice",
+ "records": {
+  "N": "1765–1809"
+ },
+ "points": [
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1785,
+   "months": "I",
+   "page": "5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1787,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1790,
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

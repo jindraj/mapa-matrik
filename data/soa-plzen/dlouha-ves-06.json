@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dlouha-ves-06",
+ "url": "https://www.portafontium.eu/register/soap-pl/dlouha-ves-06",
+ "signature": "Dlouhá Ves 06",
+ "parish": "Dlouhá Ves",
+ "records": {
+  "Z": "1828–1828"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1828,
+   "months": "XII",
+   "page": "30",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-26",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-26",
+ "signature": "Dolní Bělá 26",
+ "parish": "Dolní Bělá",
+ "records": {
+  "Z": "1887–1918"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1891,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1899,
+   "months": "IV",
+   "page": "fol. 25",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1910,
+   "months": "XII",
+   "page": "30",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1905,
+   "year_to": 1907,
+   "page": "fol. 31",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1915,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1893,
+   "year_to": 1894,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1896,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1898,
+   "months": "IV–VI",
+   "page": "57",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1899,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1907,
+   "months": "III–V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1888,
+   "months": "I",
+   "page": "fol. 66",
+   "by": "jindraj"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1888,
+   "year_to": 1889,
+   "months": "III–IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1892,
+   "months": "III–VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1894,
+   "months": "IV–VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1895,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1896,
+   "months": "V",
+   "page": "71",
+   "place": "Mrtník",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1896,
+   "year_to": 1897,
+   "months": "X–V",
+   "page": "fol. 72",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1900,
+   "year_to": 1902,
+   "page": "fol. 99",
+   "by": "jindraj"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1904,
+   "months": "XII",
+   "page": "fol. 101",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

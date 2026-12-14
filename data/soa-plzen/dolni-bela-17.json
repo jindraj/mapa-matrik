@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-17",
+ "signature": "Dolní Bělá 17",
+ "parish": "Dolní Bělá",
+ "records": {
+  "N": "1860–1881"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1870,
+   "months": "VI",
+   "page": "52",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1875,
+   "months": "VII",
+   "page": "86",
+   "by": "jindraj"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1876,
+   "months": "VIII",
+   "page": "91",
+   "by": "jindraj"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1880,
+   "months": "IV",
+   "page": "115",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

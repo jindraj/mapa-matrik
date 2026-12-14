@@ -1,0 +1,340 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3223",
+ "url": "https://digi.ceskearchivy.cz/3223",
+ "signature": "Dobrš 21",
+ "parish": "Dobrš",
+ "records": {
+  "Z": "1858–1888"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1859,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1861,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1862,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1862,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1864,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1864,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1865,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1865,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1866,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1867,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1867,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1868,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1868,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1869,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1869,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1869,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1870,
+   "months": "VIII",
+   "page": "fol. 100",
+   "by": "jindraj"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1870,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1871,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1873,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1873,
+   "months": "V",
+   "page": "fol. 133",
+   "by": "jindraj"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1873,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1874,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1875,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1875,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1875,
+   "months": "VIII",
+   "page": "159",
+   "by": "jindraj"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1875,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1876,
+   "months": "XII",
+   "page": "173",
+   "by": "jindraj"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1877,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1877,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1878,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1878,
+   "months": "VII–VIII",
+   "page": "187",
+   "by": "jindraj"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1878,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1879,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1880,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1881,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1883,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1885,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1885,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1885,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1886,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 277,
+   "type": "Z",
+   "year": 1887,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1887,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1887,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 285,
+   "type": "Z",
+   "year": 1887,
+   "months": "XII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2951",
+ "url": "https://digi.ceskearchivy.cz/2951",
+ "signature": "Čestice 7",
+ "parish": "Čestice",
+ "records": {
+  "N": "1783–1799"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1789,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1791,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1793,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1794,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1795,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1797,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1785,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1787,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1789,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1791,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1794,
+   "year_to": 1795,
+   "months": "III–VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1798,
+   "months": "III",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

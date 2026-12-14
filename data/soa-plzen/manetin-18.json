@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-18",
+ "signature": "Manětín 18",
+ "parish": "Manětín",
+ "records": {
+  "Z": "1845–1882"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1868,
+   "months": "I",
+   "page": "fol. 10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1874,
+   "months": "XI",
+   "page": "12",
+   "by": "jindraj"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1880,
+   "months": "VII",
+   "page": "fol. 14",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

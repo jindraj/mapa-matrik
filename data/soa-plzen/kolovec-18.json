@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolovec-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolovec-18",
+ "signature": "Koloveč 18 (N 1871–1886",
+ "parish": "Koloveč 18 (N 1871–1886",
+ "records": {
+  "N": "1871–1886",
+  "O": "1871–1886",
+  "Z": "1871–1886"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1872,
+   "months": "XII",
+   "page": "fol. 22",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1873,
+   "months": "X",
+   "page": "fol. 31",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1874,
+   "months": "IX",
+   "page": "fol. 44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1876,
+   "months": "V",
+   "page": "fol. 62",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1878,
+   "months": "I",
+   "page": "fol. 83",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1879,
+   "months": "III",
+   "page": "fol. 96",
+   "by": "jindraj"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1881,
+   "months": "VI",
+   "page": "122",
+   "by": "jindraj"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1872,
+   "months": "XI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-16",
+ "signature": "Klatovy 16",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1796–1818"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1817,
+   "months": "I",
+   "page": "451",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

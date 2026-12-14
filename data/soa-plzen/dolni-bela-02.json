@@ -1,0 +1,312 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-02",
+ "signature": "Dolní Bělá 02",
+ "parish": "Dolní Bělá",
+ "records": {
+  "N": "1724–1757",
+  "O": "1724–1757",
+  "Z": "1724–1757"
+ },
+ "points": [
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1728,
+   "months": "IV",
+   "page": "fol. 21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1729,
+   "months": "X",
+   "page": "fol. 27",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1729,
+   "months": "XII",
+   "page": "fol. 28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1730,
+   "months": "V",
+   "page": "fol. 29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1731,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1733,
+   "months": "X",
+   "page": "fol. 43",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "page": "fol. 50",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1737,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1737,
+   "months": "IV",
+   "page": "fol. 64",
+   "by": "jindraj"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1738,
+   "months": "V",
+   "page": "fol. 69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1739,
+   "months": "III",
+   "page": "fol. 75",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1739,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1741,
+   "months": "V",
+   "page": "fol. 87",
+   "by": "jindraj"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1742,
+   "months": "VI",
+   "page": "fol. 94",
+   "by": "jindraj"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1744,
+   "months": "X",
+   "page": "fol. 110",
+   "by": "jindraj"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1745,
+   "months": "IV",
+   "page": "114",
+   "by": "jindraj"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1747,
+   "months": "IV",
+   "page": "fol. 125",
+   "by": "jindraj"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1747,
+   "months": "VI",
+   "page": "fol. 126",
+   "by": "jindraj"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1748,
+   "months": "VI",
+   "page": "fol. 130",
+   "by": "jindraj"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XI–II",
+   "page": "fol. 146",
+   "by": "jindraj"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1752,
+   "months": "I",
+   "page": "fol. 153",
+   "by": "jindraj"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1752,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1753,
+   "months": "IV",
+   "page": "fol. 160",
+   "by": "jindraj"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "page": "21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1736,
+   "months": "XI",
+   "page": "fol. 21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1747,
+   "months": "V",
+   "page": "fol. 45",
+   "by": "jindraj"
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1749,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 258,
+   "type": "O",
+   "year": 1749,
+   "months": "XI",
+   "page": "fol. 50",
+   "by": "jindraj"
+  },
+  {
+   "scan": 259,
+   "type": "O",
+   "year": 1750,
+   "months": "XI",
+   "page": "52",
+   "by": "jindraj"
+  },
+  {
+   "scan": 291,
+   "type": "Z",
+   "year": 1730,
+   "months": "X",
+   "page": "fol. 23",
+   "by": "jindraj"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1743,
+   "months": "III",
+   "page": "fol. 63",
+   "by": "jindraj"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1743,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1743,
+   "months": "V",
+   "page": "fol. 65",
+   "by": "jindraj"
+  },
+  {
+   "scan": 357,
+   "type": "Z",
+   "year": 1747,
+   "months": "VII",
+   "page": "fol. 90",
+   "by": "jindraj"
+  },
+  {
+   "scan": 359,
+   "type": "Z",
+   "year": 1748,
+   "months": "III",
+   "page": "fol. 92",
+   "by": "jindraj"
+  },
+  {
+   "scan": 391,
+   "type": "Z",
+   "year": 1755,
+   "months": "I",
+   "page": "fol. 124",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3206",
+ "url": "https://digi.ceskearchivy.cz/3206",
+ "signature": "Dobrš 4",
+ "parish": "Dobrš",
+ "records": {
+  "N": "1804–1819"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1805,
+   "months": "III",
+   "page": "63",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1807,
+   "months": "VI",
+   "page": "69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1812,
+   "months": "I",
+   "page": "83",
+   "place": "Drážov",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1811,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1813,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1817,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1807,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1811,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1813,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1815,
+   "months": "III",
+   "page": "135",
+   "place": "Hořejšice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1804,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1807,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1810,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1812,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1814,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1816,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1805,
+   "months": "II",
+   "page": "351",
+   "by": "jindraj"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1808,
+   "months": "VII",
+   "page": "363",
+   "by": "jindraj"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1810,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1811,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1812,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1813,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1813,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "IX–I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1815,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1816,
+   "months": "I–II",
+   "page": "383",
+   "by": "jindraj"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1817,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1818,
+   "months": "X–VII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

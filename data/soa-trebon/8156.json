@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8156",
+ "url": "https://digi.ceskearchivy.cz/8156",
+ "signature": "Vacov 20",
+ "parish": "Vacov",
+ "records": {
+  "N": "1843–1893"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1851,
+   "months": "I",
+   "page": "15",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

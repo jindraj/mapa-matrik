@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3902",
+ "url": "https://digi.ceskearchivy.cz/3902",
+ "signature": "Hoštice 12",
+ "parish": "Hoštice",
+ "records": {
+  "O": "1844–1863"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1849,
+   "months": "II",
+   "page": "241",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-12",
+ "signature": "Dolní Bělá 12",
+ "parish": "Dolní Bělá",
+ "records": {
+  "Z": "1758–1795"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1766,
+   "months": "V",
+   "page": "28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1767,
+   "months": "VIII",
+   "page": "31",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1772,
+   "months": "VII",
+   "page": "51",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "XI–I",
+   "page": "63",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

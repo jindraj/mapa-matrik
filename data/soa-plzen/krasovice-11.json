@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-11",
+ "signature": "Krašovice 11",
+ "parish": "Krašovice",
+ "records": {
+  "Z": "1805–1849"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1817,
+   "months": "III",
+   "page": "9",
+   "by": "jindraj"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1825,
+   "months": "II",
+   "page": "14",
+   "by": "jindraj"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1838,
+   "months": "III",
+   "page": "23",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-24",
+ "signature": "Bukovník 24",
+ "parish": "Bukovník",
+ "records": {
+  "Z": "1826–1839"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1826,
+   "months": "X",
+   "page": "41",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1839,
+   "months": "I",
+   "page": "88",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

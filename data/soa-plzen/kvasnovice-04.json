@@ -30,12 +30,24 @@
    "year": 1804,
    "year_to": 1807,
    "by": "pe-pan"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1795,
+   "months": "X",
+   "page": "3",
+   "by": "jindraj"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ],
  "notes": [

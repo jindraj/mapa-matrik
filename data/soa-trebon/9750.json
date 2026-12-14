@@ -1,0 +1,427 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9750",
+ "url": "https://digi.ceskearchivy.cz/9750",
+ "signature": "Dobrš 21A",
+ "parish": "Dobrš",
+ "records": {
+  "Z": "1889–1949"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1889,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1889,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1890,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1890,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1891,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1891,
+   "months": "X",
+   "page": "26",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1892,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1892,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1892,
+   "months": "IX–X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1893,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1893,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1893,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1895,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1896,
+   "months": "I",
+   "page": "54",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1896,
+   "months": "X–XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1897,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1897,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1897,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1898,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1898,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1899,
+   "months": "VII",
+   "page": "75",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1899,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1902,
+   "months": "II",
+   "page": "91",
+   "by": "jindraj"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1902,
+   "months": "II",
+   "page": "92",
+   "by": "jindraj"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1902,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1903,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1907,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1907,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1908,
+   "months": "III–IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1908,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1910,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1910,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1911,
+   "months": "XI–XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1913,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1913,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1914,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1916,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1917,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1917,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1918,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1919,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "year": 1920,
+   "months": "II–III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1920,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 246,
+   "type": "Z",
+   "year": 1922,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 248,
+   "type": "Z",
+   "year": 1922,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1923,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 261,
+   "type": "Z",
+   "year": 1925,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1926,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1930,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 281,
+   "type": "Z",
+   "year": 1931,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1931,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 292,
+   "type": "Z",
+   "year": 1933,
+   "months": "IX–XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1934,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1935,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 305,
+   "type": "Z",
+   "year": 1937,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1937,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 318,
+   "type": "Z",
+   "year": 1941,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mecin-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/mecin-15",
+ "signature": "Měčín 15",
+ "parish": "Měčín",
+ "records": {
+  "O": "1876–1925"
+ },
+ "points": [
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1914,
+   "months": "II",
+   "place": "Nedanice",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

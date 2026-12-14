@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "techonice-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/techonice-09",
+ "signature": "Těchonice 09",
+ "parish": "Těchonice",
+ "records": {
+  "Z": "1832–1901"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1849,
+   "months": "IV",
+   "page": "fol. 126",
+   "by": "jindraj"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1869,
+   "months": "VI",
+   "page": "fol. 137",
+   "by": "jindraj"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1880,
+   "months": "XII",
+   "page": "fol. 145",
+   "by": "jindraj"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1888,
+   "months": "XII",
+   "page": "fol. 152",
+   "by": "jindraj"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1891,
+   "months": "II",
+   "page": "fol. 154",
+   "by": "jindraj"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1898,
+   "months": "I",
+   "page": "fol. 160",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

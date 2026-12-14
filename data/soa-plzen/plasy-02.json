@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "plasy-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/plasy-02",
+ "signature": "Plasy 02",
+ "parish": "Plasy",
+ "records": {
+  "Z": "1708–1784"
+ },
+ "points": [
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1774,
+   "months": "XII",
+   "page": "fol. 178",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

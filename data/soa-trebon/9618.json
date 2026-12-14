@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9618",
+ "url": "https://digi.ceskearchivy.cz/9618",
+ "signature": "Čestice 26A",
+ "parish": "Čestice",
+ "records": {
+  "Z": "1915–1935"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1915,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1915,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1918,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1919,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1919,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1921,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1924,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1925,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1930,
+   "months": "IX",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

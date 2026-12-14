@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2950",
+ "url": "https://digi.ceskearchivy.cz/2950",
+ "signature": "Čestice 6",
+ "parish": "Čestice",
+ "records": {
+  "N": "1765–1783"
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1775,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1776,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1777,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1779,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1780,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1782,
+   "months": "VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1782,
+   "months": "XII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

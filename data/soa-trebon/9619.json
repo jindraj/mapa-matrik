@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9619",
+ "url": "https://digi.ceskearchivy.cz/9619",
+ "signature": "Čestice 26B",
+ "parish": "Čestice",
+ "records": {
+  "Z": "1936–1949"
+ },
+ "points": [
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1946,
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1948,
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krecov-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/krecov-22",
+ "signature": "Křečov 22 (O 1890–1931",
+ "parish": "Křečov 22 (O 1890–1931",
+ "records": {
+  "O": "1890–1931"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1890,
+   "months": "VII",
+   "page": "fol. 1",
+   "by": "jindraj"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1891,
+   "months": "V",
+   "page": "fol. 4",
+   "by": "jindraj"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1891,
+   "months": "VII",
+   "page": "fol. 6",
+   "by": "jindraj"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1894,
+   "months": "I",
+   "page": "fol. 15",
+   "by": "jindraj"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1894,
+   "year_to": 1895,
+   "months": "XI–II",
+   "page": "fol. 16",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1895,
+   "months": "II–VI",
+   "page": "fol. 17",
+   "by": "jindraj"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1896,
+   "months": "I",
+   "page": "fol. 19",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1896,
+   "months": "VI",
+   "page": "fol. 21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1896,
+   "months": "VI",
+   "page": "fol. 22",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1897,
+   "months": "III",
+   "page": "fol. 24",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1898,
+   "year_to": 1899,
+   "months": "XI–I",
+   "page": "fol. 28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1899,
+   "months": "II",
+   "page": "fol. 29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1899,
+   "months": "VIII",
+   "page": "fol. 32",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1900,
+   "months": "V–VI",
+   "page": "fol. 33",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1902,
+   "months": "I",
+   "page": "fol. 39",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1902,
+   "months": "XI",
+   "page": "fol. 41",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1903,
+   "months": "VI",
+   "page": "fol. 43",
+   "by": "jindraj"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1903,
+   "months": "VIII",
+   "page": "fol. 44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1903,
+   "months": "XI",
+   "page": "fol. 45",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1904,
+   "months": "II",
+   "page": "fol. 46",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1905,
+   "months": "XI",
+   "page": "fol. 51",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1906,
+   "months": "XI",
+   "page": "fol. 54",
+   "by": "jindraj"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1907,
+   "months": "VI",
+   "page": "fol. 55",
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1907,
+   "months": "VII–XI",
+   "page": "fol. 56",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1910,
+   "months": "I",
+   "page": "fol. 63",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1910,
+   "months": "XI",
+   "page": "fol. 65",
+   "by": "jindraj"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1911,
+   "months": "X",
+   "page": "fol. 69",
+   "by": "jindraj"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1912,
+   "months": "II",
+   "page": "fol. 72",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1913,
+   "months": "IV",
+   "page": "fol. 78",
+   "by": "jindraj"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1913,
+   "months": "V",
+   "page": "fol. 79",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1914,
+   "months": "I",
+   "page": "fol. 83",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1914,
+   "months": "II",
+   "page": "fol. 84",
+   "by": "jindraj"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1919,
+   "months": "II",
+   "page": "fol. 96",
+   "by": "jindraj"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1919,
+   "months": "III",
+   "page": "fol. 98",
+   "by": "jindraj"
+  },
+  {
+   "scan": 103,
+   "type": "O",
+   "year": 1919,
+   "months": "VII",
+   "page": "101",
+   "by": "jindraj"
+  },
+  {
+   "scan": 104,
+   "type": "O",
+   "year": 1919,
+   "months": "VII",
+   "page": "102",
+   "by": "jindraj"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1923,
+   "months": "V",
+   "page": "fol. 124",
+   "by": "jindraj"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1923,
+   "months": "VI",
+   "page": "fol. 125",
+   "by": "jindraj"
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1924,
+   "months": "VII",
+   "page": "fol. 129",
+   "by": "jindraj"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1926,
+   "months": "I",
+   "page": "fol. 135",
+   "by": "jindraj"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1928,
+   "months": "IV",
+   "page": "fol. 141",
+   "by": "jindraj"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1929,
+   "months": "I",
+   "page": "fol. 143",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

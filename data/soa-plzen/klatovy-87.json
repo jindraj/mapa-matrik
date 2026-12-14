@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-87",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-87",
+ "signature": "Klatovy 87",
+ "parish": "Klatovy",
+ "records": {
+  "Z": "1930–1930"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1930,
+   "months": "VIII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

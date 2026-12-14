@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-15",
+ "signature": "Krašovice 15",
+ "parish": "Krašovice",
+ "records": {
+  "N": "1828–1909"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1831,
+   "months": "IV",
+   "page": "3",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1841,
+   "months": "V",
+   "page": "12–13",
+   "by": "jindraj"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1848,
+   "months": "III–IX",
+   "page": "24–25",
+   "by": "jindraj"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1851,
+   "months": "VIII",
+   "page": "32",
+   "by": "jindraj"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1854,
+   "months": "IV",
+   "page": "36",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1855,
+   "year_to": 1856,
+   "months": "XI–VII",
+   "page": "42",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1859,
+   "months": "VIII",
+   "page": "50",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1863,
+   "months": "III",
+   "page": "58",
+   "by": "jindraj"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1871,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1877,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1879,
+   "months": "I",
+   "page": "100–101",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1880,
+   "months": "XI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-13",
+ "signature": "Němčice 13",
+ "parish": "Němčice",
+ "records": {
+  "Z": "1784–1855"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1845,
+   "year_to": 1846,
+   "months": "III–II",
+   "page": "69",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

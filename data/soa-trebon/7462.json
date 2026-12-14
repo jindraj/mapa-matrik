@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7462",
+ "url": "https://digi.ceskearchivy.cz/7462",
+ "signature": "Strakonice 45",
+ "parish": "Strakonice",
+ "records": {
+  "Z": "1907–1921"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1918,
+   "months": "X",
+   "page": "240",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

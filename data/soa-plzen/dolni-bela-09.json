@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-09",
+ "signature": "Dolní Bělá 09",
+ "parish": "Dolní Bělá",
+ "records": {
+  "O": "1784–1812"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1785,
+   "months": "I",
+   "page": "fol. 1",
+   "by": "jindraj"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1804,
+   "page": "11",
+   "by": "jindraj"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1805,
+   "months": "II",
+   "page": "13",
+   "by": "jindraj"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1808,
+   "months": "II",
+   "page": "fol. 18",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1811,
+   "months": "XI",
+   "page": "10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1799,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1807,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1788,
+   "months": "I",
+   "page": "106",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1797,
+   "months": "I",
+   "page": "fol. 107",
+   "by": "jindraj"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1812,
+   "months": "II",
+   "page": "fol. 109",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

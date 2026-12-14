@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-06",
+ "signature": "Krašovice 06",
+ "parish": "Krašovice",
+ "records": {
+  "O": "1862–1877"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1862,
+   "months": "III",
+   "page": "35",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1866,
+   "months": "I",
+   "page": "45",
+   "by": "jindraj"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1877,
+   "months": "II",
+   "page": "72",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

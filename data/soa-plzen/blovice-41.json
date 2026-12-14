@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-41",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-41",
+ "signature": "Blovice 41",
+ "parish": "Blovice",
+ "records": {
+  "Z": "1905–1917"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1905,
+   "months": "I",
+   "page": "101",
+   "by": "jindraj"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1905,
+   "months": "V",
+   "page": "108",
+   "by": "jindraj"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1909,
+   "months": "VI",
+   "page": "181",
+   "by": "jindraj"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1910,
+   "months": "VIII",
+   "page": "197",
+   "by": "jindraj"
+  },
+  {
+   "scan": 328,
+   "type": "Z",
+   "year": 1917,
+   "months": "VII",
+   "page": "326",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2969",
+ "url": "https://digi.ceskearchivy.cz/2969",
+ "signature": "Čestice 25",
+ "parish": "Čestice",
+ "records": {
+  "Z": "1815–1880"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1821,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1832,
+   "months": "XII–I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1834,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1857,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1860,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1864,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1864,
+   "year_to": 1865,
+   "months": "VII–V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1871,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1873,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1875,
+   "year_to": 1877,
+   "page": "250",
+   "by": "jindraj"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1878,
+   "months": "II–V",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

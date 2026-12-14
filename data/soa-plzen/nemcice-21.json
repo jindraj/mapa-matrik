@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-21",
+ "signature": "Němčice 21",
+ "parish": "Němčice",
+ "records": {
+  "Z": "1911–1949"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1911,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1912,
+   "months": "XII",
+   "page": "16–17",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1914,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1919,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1919,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1930,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1945,
+   "months": "VI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

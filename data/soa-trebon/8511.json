@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8511",
+ "url": "https://digi.ceskearchivy.cz/8511",
+ "signature": "Volenice 13",
+ "parish": "Volenice",
+ "records": {
+  "N": "1884–1899"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1894,
+   "months": "V",
+   "place": "Kladruby",
+   "by": "jindraj"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1884,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1890,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1893,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1894,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 257,
+   "type": "N",
+   "year": 1895,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1897,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 267,
+   "type": "N",
+   "year": 1899,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 368,
+   "type": "N",
+   "year": 1884,
+   "months": "IV",
+   "page": "484",
+   "place": "Zvotoky",
+   "by": "jindraj"
+  },
+  {
+   "scan": 370,
+   "type": "N",
+   "year": 1885,
+   "months": "XI",
+   "page": "486",
+   "place": "Zvotoky",
+   "by": "jindraj"
+  },
+  {
+   "scan": 372,
+   "type": "N",
+   "year": 1887,
+   "months": "IV",
+   "page": "488",
+   "place": "Zvotoky",
+   "by": "jindraj"
+  },
+  {
+   "scan": 373,
+   "type": "N",
+   "year": 1887,
+   "months": "IX",
+   "page": "489",
+   "place": "Zvotoky",
+   "by": "jindraj"
+  },
+  {
+   "scan": 374,
+   "type": "N",
+   "year": 1889,
+   "months": "II",
+   "page": "490",
+   "place": "Zvotoky",
+   "by": "jindraj"
+  },
+  {
+   "scan": 375,
+   "type": "N",
+   "year": 1889,
+   "year_to": 1890,
+   "months": "VII–III",
+   "page": "491",
+   "place": "Zvotoky",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

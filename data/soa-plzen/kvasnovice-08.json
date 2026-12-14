@@ -11,6 +11,15 @@
  },
  "points": [
   {
+   "scan": 90,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1816,
+   "months": "IV–I",
+   "page": "fol. 97",
+   "by": "jindraj"
+  },
+  {
    "scan": 92,
    "type": "Z",
    "year": 1822,
@@ -29,6 +38,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ],
  "notes": [

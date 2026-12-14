@@ -11,6 +11,22 @@
  },
  "points": [
   {
+   "scan": 51,
+   "type": "N",
+   "year": 1827,
+   "months": "V",
+   "page": "95",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1829,
+   "months": "II",
+   "page": "100",
+   "by": "jindraj"
+  },
+  {
    "scan": 296,
    "type": "N",
    "year": 1820,
@@ -21,6 +37,10 @@
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

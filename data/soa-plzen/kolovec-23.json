@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolovec-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolovec-23",
+ "signature": "Koloveč 23 (N 1887–1909",
+ "parish": "Koloveč 23 (N 1887–1909",
+ "records": {
+  "N": "1887–1909",
+  "O": "1887–1909",
+  "Z": "1887–1909"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1887,
+   "months": "IV",
+   "page": "fol. 4",
+   "by": "jindraj"
+  },
+  {
+   "scan": 297,
+   "type": "Z",
+   "year": 1888,
+   "months": "X",
+   "page": "fol. 289",
+   "by": "jindraj"
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1889,
+   "months": "III",
+   "page": "fol. 290",
+   "by": "jindraj"
+  },
+  {
+   "scan": 302,
+   "type": "Z",
+   "year": 1890,
+   "months": "V",
+   "page": "fol. 294",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

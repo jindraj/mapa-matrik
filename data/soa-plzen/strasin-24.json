@@ -17,6 +17,14 @@
    "by": "schranka"
   },
   {
+   "scan": 149,
+   "type": "Z",
+   "year": 1859,
+   "months": "IV",
+   "page": "292",
+   "by": "jindraj"
+  },
+  {
    "scan": 167,
    "type": "Z",
    "year": 1865,
@@ -32,6 +40,10 @@
   {
    "by": "schranka",
    "date": "2026-11-19"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ],
  "notes": [

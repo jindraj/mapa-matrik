@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2970",
+ "url": "https://digi.ceskearchivy.cz/2970",
+ "signature": "Čestice 26",
+ "parish": "Čestice",
+ "records": {
+  "Z": "1880–1914"
+ },
+ "points": [
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1888,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1880,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1882,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1887,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1889,
+   "months": "IX–X",
+   "page": "120",
+   "by": "jindraj"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1892,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1893,
+   "months": "I–III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1894,
+   "months": "I–II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1894,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1897,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1903,
+   "year_to": 1904,
+   "months": "X–XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1905,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1908,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1910,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1913,
+   "year_to": 1914,
+   "months": "VII–I",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

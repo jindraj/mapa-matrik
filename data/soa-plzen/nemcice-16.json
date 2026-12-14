@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-16",
+ "signature": "Němčice 16",
+ "parish": "Němčice",
+ "records": {
+  "N": "1882–1901"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1887,
+   "months": "V",
+   "page": "9",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1888,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1889,
+   "months": "IX",
+   "page": "44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1892,
+   "months": "X",
+   "page": "90",
+   "by": "jindraj"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1893,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1895,
+   "months": "IX",
+   "page": "143",
+   "by": "jindraj"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1895,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1897,
+   "months": "XI",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

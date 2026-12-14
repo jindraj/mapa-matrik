@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-10",
+ "signature": "Bukovník 10",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1820–1820"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1820,
+   "months": "III",
+   "page": "25",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

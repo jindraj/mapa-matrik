@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolovec-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolovec-12",
+ "signature": "Koloveč 12 (N 1819–1851",
+ "parish": "Koloveč 12 (N 1819–1851",
+ "records": {
+  "N": "1819–1851",
+  "Z": "1819–1851"
+ },
+ "points": [
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1848,
+   "months": "V",
+   "page": "fol. 148",
+   "by": "jindraj"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1850,
+   "months": "IV",
+   "page": "fol. 160",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

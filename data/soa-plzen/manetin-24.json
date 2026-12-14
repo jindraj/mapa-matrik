@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-24",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-24",
+ "signature": "Manětín 24",
+ "parish": "Manětín",
+ "records": {
+  "O": "1855–1924"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1863,
+   "months": "III–IX",
+   "page": "fol. 3",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1869,
+   "months": "IV",
+   "page": "fol. 7",
+   "by": "jindraj"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1858,
+   "months": "XI",
+   "page": "fol. 1",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1875,
+   "months": "V",
+   "page": "fol. 5",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1863,
+   "months": "II",
+   "page": "fol. 1",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

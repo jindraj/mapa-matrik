@@ -1,0 +1,167 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-06",
+ "signature": "Manětín 06",
+ "parish": "Manětín",
+ "records": {
+  "N": "1752–1793",
+  "O": "1752–1793",
+  "Z": "1752–1793"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1754,
+   "months": "V",
+   "page": "18",
+   "by": "jindraj"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1757,
+   "months": "II",
+   "page": "34",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1759,
+   "months": "II",
+   "page": "43",
+   "by": "jindraj"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1762,
+   "months": "I",
+   "page": "57",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1767,
+   "months": "VI",
+   "page": "87",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1770,
+   "months": "VI",
+   "page": "105",
+   "by": "jindraj"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1773,
+   "months": "XII",
+   "page": "122",
+   "by": "jindraj"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1778,
+   "months": "III",
+   "page": "143",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1780,
+   "months": "XII",
+   "page": "160",
+   "by": "jindraj"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1767,
+   "months": "VI",
+   "page": "27",
+   "by": "jindraj"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "page": "37",
+   "by": "jindraj"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1781,
+   "months": "II",
+   "page": "48",
+   "by": "jindraj"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1784,
+   "months": "I",
+   "page": "54",
+   "by": "jindraj"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1785,
+   "months": "XI",
+   "page": "57",
+   "by": "jindraj"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1757,
+   "months": "III",
+   "page": "17",
+   "by": "jindraj"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1758,
+   "months": "II",
+   "page": "20",
+   "by": "jindraj"
+  },
+  {
+   "scan": 244,
+   "type": "Z",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "XII–I",
+   "page": "32",
+   "by": "jindraj"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1778,
+   "months": "IX",
+   "page": "88",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

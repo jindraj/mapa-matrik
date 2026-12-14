@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "manetin-32",
+ "url": "https://www.portafontium.eu/register/soap-pn/manetin-32",
+ "signature": "Manětín 32",
+ "parish": "Manětín",
+ "records": {
+  "N": "1857–1924"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1910,
+   "months": "IX",
+   "page": "42",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1913,
+   "months": "VI",
+   "page": "44",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

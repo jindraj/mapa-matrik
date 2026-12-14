@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "blovice-17",
+ "url": "https://www.portafontium.eu/register/soap-pn/blovice-17",
+ "signature": "Blovice 17",
+ "parish": "Blovice",
+ "records": {
+  "N": "1854–1857"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1854,
+   "months": "XI",
+   "page": "197",
+   "by": "jindraj"
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1857,
+   "months": "V",
+   "page": "271",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

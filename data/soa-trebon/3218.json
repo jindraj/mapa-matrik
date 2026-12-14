@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3218",
+ "url": "https://digi.ceskearchivy.cz/3218",
+ "signature": "Dobrš 16",
+ "parish": "Dobrš",
+ "records": {
+  "O": "1840–1865"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1844,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1849,
+   "months": "I",
+   "page": "fol. 25",
+   "by": "jindraj"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1849,
+   "months": "XI",
+   "page": "fol. 28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1852,
+   "months": "IX",
+   "page": "fol. 38",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1852,
+   "months": "XI",
+   "page": "fol. 39",
+   "by": "jindraj"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1853,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1853,
+   "by": "jindraj"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1854,
+   "months": "II",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

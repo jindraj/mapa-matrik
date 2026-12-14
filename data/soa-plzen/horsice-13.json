@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsice-13",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsice-13",
+ "signature": "Horšice 13",
+ "parish": "Horšice",
+ "records": {
+  "Z": "1840–1895"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1855,
+   "months": "XII",
+   "page": "fol. 12",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1870,
+   "months": "III",
+   "page": "fol. 26",
+   "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1877,
+   "months": "IX",
+   "page": "fol. 33",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mecin-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/mecin-07",
+ "signature": "Měčín 07",
+ "parish": "Měčín",
+ "records": {
+  "Z": "1839–1886"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1841,
+   "months": "III",
+   "page": "330–331",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

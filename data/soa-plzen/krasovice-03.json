@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-03",
+ "signature": "Krašovice 03",
+ "parish": "Krašovice",
+ "records": {
+  "N": "1822–1859"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1853,
+   "months": "IX",
+   "page": "82",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

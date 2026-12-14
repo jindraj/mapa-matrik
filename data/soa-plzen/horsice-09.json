@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "horsice-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/horsice-09",
+ "signature": "Horšice 09",
+ "parish": "Horšice",
+ "records": {
+  "N": "1840–1865"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1842,
+   "months": "III",
+   "page": "fol. 3",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1844,
+   "months": "IV",
+   "page": "fol. 9",
+   "by": "jindraj"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1849,
+   "months": "II",
+   "page": "fol. 21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1851,
+   "months": "VIII",
+   "page": "fol. 29",
+   "by": "jindraj"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1853,
+   "months": "II",
+   "page": "fol. 34",
+   "by": "jindraj"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1856,
+   "months": "X",
+   "page": "fol. 40",
+   "by": "jindraj"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1859,
+   "months": "X",
+   "page": "fol. 48",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

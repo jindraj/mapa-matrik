@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "ledce-25",
+ "url": "https://www.portafontium.eu/register/soap-pn/ledce-25",
+ "signature": "Ledce 25",
+ "parish": "Ledce",
+ "records": {
+  "N": "1875–1890",
+  "Z": "1875–1890"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1875,
+   "months": "XI",
+   "page": "fol. 2",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1876,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1878,
+   "months": "IX",
+   "page": "32",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1882,
+   "months": "X",
+   "page": "87",
+   "by": "jindraj"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1885,
+   "months": "III",
+   "page": "123",
+   "by": "jindraj"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1888,
+   "months": "X",
+   "page": "189",
+   "by": "jindraj"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1886,
+   "months": "I",
+   "page": "361",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

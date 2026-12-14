@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2949",
+ "url": "https://digi.ceskearchivy.cz/2949",
+ "signature": "Čestice 5",
+ "parish": "Čestice",
+ "records": {
+  "O": "1765–1784"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1781,
+   "months": "I",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

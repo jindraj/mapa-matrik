@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "krasovice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/krasovice-08",
+ "signature": "Krašovice 08",
+ "parish": "Krašovice",
+ "records": {
+  "Z": "1805–1862"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1833,
+   "months": "XI",
+   "page": "10",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1850,
+   "year_to": 1853,
+   "page": "18–19",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1855,
+   "months": "I",
+   "page": "20–21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1861,
+   "page": "26–27",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

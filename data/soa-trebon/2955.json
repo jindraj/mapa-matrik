@@ -1,0 +1,426 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2955",
+ "url": "https://digi.ceskearchivy.cz/2955",
+ "signature": "Čestice 11",
+ "parish": "Čestice",
+ "records": {
+  "N": "1840–1898"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1840,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1843,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1844,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1845,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1847,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1849,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1850,
+   "months": "I–III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1850,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1851,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1852,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1852,
+   "months": "IX",
+   "page": "fol. 28",
+   "by": "jindraj"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1854,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1857,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1858,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1864,
+   "months": "II",
+   "page": "fol. 56",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1865,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1867,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1867,
+   "months": "VI",
+   "page": "fol. 65",
+   "by": "jindraj"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1874,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1875,
+   "months": "III–VI",
+   "page": "83",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1875,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1877,
+   "page": "87",
+   "by": "jindraj"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1878,
+   "by": "jindraj"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1879,
+   "months": "IV–V",
+   "page": "93",
+   "by": "jindraj"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1880,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1880,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1881,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1881,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1882,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1882,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1882,
+   "months": "IX",
+   "page": "102",
+   "by": "jindraj"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1884,
+   "months": "VI–VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1884,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1885,
+   "months": "III–VII",
+   "page": "107",
+   "by": "jindraj"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1885,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1886,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1886,
+   "months": "V",
+   "page": "110",
+   "by": "jindraj"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1887,
+   "months": "VI",
+   "page": "112",
+   "place": "Hoslovice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1887,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1888,
+   "months": "II",
+   "page": "114",
+   "by": "jindraj"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1888,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1890,
+   "months": "I–V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1890,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1890,
+   "months": "VIII",
+   "place": "Hoslovice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1890,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1892,
+   "months": "IX–X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1893,
+   "months": "VIII–IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1893,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1894,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1895,
+   "months": "I–V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1895,
+   "months": "IX–XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1896,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1897,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1897,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1897,
+   "months": "VI–VIII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1898,
+   "months": "V",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

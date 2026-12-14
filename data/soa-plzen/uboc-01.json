@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uboc-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/uboc-01",
+ "signature": "Úboč 01 (N 1690–1758",
+ "parish": "Úboč 01 (N 1690–1758",
+ "records": {
+  "N": "1690–1758",
+  "O": "1690–1758",
+  "Z": "1690–1758"
+ },
+ "points": [
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1743,
+   "months": "V",
+   "page": "fol. 202",
+   "by": "jindraj"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1744,
+   "months": "XII",
+   "page": "fol. 204",
+   "by": "jindraj"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1742,
+   "months": "XI",
+   "page": "fol. 207",
+   "by": "jindraj"
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1743,
+   "months": "VII",
+   "page": "fol. 308",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

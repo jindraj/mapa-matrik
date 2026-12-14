@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uboc-04",
+ "url": "https://www.portafontium.eu/register/soap-do/uboc-04",
+ "signature": "Úboč 04",
+ "parish": "Úboč",
+ "records": {
+  "N": "1784–1845",
+  "O": "1784–1845",
+  "Z": "1784–1845"
+ },
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1832,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1834,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1834,
+   "months": "IV",
+   "page": "fol. 64",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

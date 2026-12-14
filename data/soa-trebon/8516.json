@@ -11,17 +11,35 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1827,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
    "scan": 160,
    "type": "O",
    "year": 1862,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1869,
+   "months": "VIII",
+   "by": "jindraj"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
   }
  ]
 }

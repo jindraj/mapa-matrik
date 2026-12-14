@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2968",
+ "url": "https://digi.ceskearchivy.cz/2968",
+ "signature": "Čestice 24",
+ "parish": "Čestice",
+ "records": {
+  "Z": "1784–1814"
+ },
+ "points": [
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1791,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1793,
+   "months": "IX",
+   "page": "1061",
+   "by": "jindraj"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1796,
+   "months": "III",
+   "page": "1065",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1786,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1788,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1795,
+   "months": "VIII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

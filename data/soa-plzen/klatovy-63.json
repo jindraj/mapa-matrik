@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-63",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-63",
+ "signature": "Klatovy 63",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1873–1887"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1877,
+   "months": "IV",
+   "page": "fol. 86",
+   "by": "jindraj"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1879,
+   "months": "IV",
+   "page": "fol. 123",
+   "by": "jindraj"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1883,
+   "months": "IX",
+   "page": "fol. 219",
+   "by": "jindraj"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1886,
+   "months": "II",
+   "page": "fol. 271",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

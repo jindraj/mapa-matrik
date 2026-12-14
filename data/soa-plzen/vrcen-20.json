@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vrcen-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/vrcen-20",
+ "signature": "Vrčeň 20 (O Srby",
+ "parish": "Vrčeň 20 (O Srby",
+ "records": {
+  "O": "1827–1914"
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1897,
+   "months": "V",
+   "page": "fol. 29",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

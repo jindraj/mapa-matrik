@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-27",
+ "signature": "Dolní Bělá 27",
+ "parish": "Dolní Bělá",
+ "records": {
+  "Z": "1906–1931"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1914,
+   "months": "I",
+   "page": "21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1915,
+   "year_to": 1917,
+   "page": "22",
+   "by": "jindraj"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1918,
+   "months": "X",
+   "page": "24",
+   "by": "jindraj"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1912,
+   "year_to": 1914,
+   "page": "fol. 40",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1922,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1930,
+   "months": "VII",
+   "page": "fol. 44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1913,
+   "months": "I",
+   "page": "49",
+   "by": "jindraj"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1924,
+   "months": "V",
+   "page": "59",
+   "by": "jindraj"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1926,
+   "months": "V",
+   "page": "67",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1929,
+   "months": "IV–XI",
+   "page": "fol. 74",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

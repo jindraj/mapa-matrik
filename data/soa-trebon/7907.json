@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7907",
+ "url": "https://digi.ceskearchivy.cz/7907",
+ "signature": "Tábor 54",
+ "parish": "Tábor",
+ "records": {
+  "Z": "1908–1914"
+ },
+ "points": [
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1909,
+   "months": "IX",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

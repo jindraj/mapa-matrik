@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-31",
+ "signature": "Klatovy 31",
+ "parish": "Klatovy",
+ "records": {
+  "Z": "1872–1887"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1880,
+   "months": "X",
+   "page": "fol. 132",
+   "by": "jindraj"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1884,
+   "months": "IV",
+   "page": "fol. 193",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

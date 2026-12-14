@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "straziste-05",
+ "url": "https://www.portafontium.eu/register/soap-pn/straziste-05",
+ "signature": "Strážiště 05",
+ "parish": "Strážiště",
+ "records": {
+  "N": "1801–1840"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1806,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1808,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1821,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "II–IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1828,
+   "months": "III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1830,
+   "year_to": 1831,
+   "page": "22",
+   "by": "jindraj"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1833,
+   "months": "VI",
+   "page": "26",
+   "by": "jindraj"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1835,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1835,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1837,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1812,
+   "months": "X",
+   "page": "168",
+   "by": "jindraj"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1815,
+   "months": "I",
+   "page": "172",
+   "by": "jindraj"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1821,
+   "months": "VII",
+   "page": "189",
+   "by": "jindraj"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1829,
+   "months": "III",
+   "page": "208",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1833,
+   "months": "IV",
+   "page": "220",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

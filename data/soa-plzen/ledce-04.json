@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "ledce-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/ledce-04",
+ "signature": "Ledce 04",
+ "parish": "Ledce",
+ "records": {
+  "N": "1733–1733",
+  "O": "1733–1733",
+  "Z": "1733–1733"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1733,
+   "months": "X",
+   "page": "fol. 211",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

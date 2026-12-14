@@ -1,0 +1,204 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-04",
+ "signature": "Dolní Bělá 04",
+ "parish": "Dolní Bělá",
+ "records": {
+  "N": "1796–1812"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1797,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1799,
+   "months": "V",
+   "by": "jindraj"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1803,
+   "months": "II",
+   "page": "fol. 7",
+   "by": "jindraj"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1804,
+   "months": "VII",
+   "page": "fol. 9",
+   "by": "jindraj"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1808,
+   "months": "VI",
+   "page": "fol. 17",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1809,
+   "months": "II",
+   "page": "fol. 18",
+   "by": "jindraj"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1810,
+   "months": "II",
+   "page": "fol. 21",
+   "by": "jindraj"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1810,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1796,
+   "months": "XII",
+   "page": "fol. 41",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1800,
+   "months": "I",
+   "page": "fol. 43",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1802,
+   "months": "IX",
+   "page": "fol. 44",
+   "by": "jindraj"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1804,
+   "months": "IX",
+   "page": "46",
+   "by": "jindraj"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1804,
+   "months": "XI",
+   "page": "fol. 125",
+   "by": "jindraj"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1807,
+   "months": "VI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1810,
+   "months": "I",
+   "page": "fol. 128",
+   "by": "jindraj"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1797,
+   "months": "II",
+   "page": "fol. 174",
+   "by": "jindraj"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1799,
+   "months": "IV",
+   "page": "fol. 175",
+   "by": "jindraj"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1801,
+   "months": "XII",
+   "page": "fol. 177",
+   "by": "jindraj"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1804,
+   "months": "VIII",
+   "page": "fol. 180",
+   "by": "jindraj"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1806,
+   "months": "X",
+   "page": "fol. 182",
+   "by": "jindraj"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1809,
+   "months": "VI",
+   "page": "fol. 184",
+   "by": "jindraj"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1809,
+   "year_to": 1810,
+   "months": "XI–VI",
+   "page": "fol. 185",
+   "by": "jindraj"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1812,
+   "months": "VII–VIII",
+   "page": "fol. 188",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

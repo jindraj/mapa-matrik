@@ -1,0 +1,224 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolni-bela-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolni-bela-11",
+ "signature": "Dolní Bělá 11",
+ "parish": "Dolní Bělá",
+ "records": {
+  "O": "1837–1865"
+ },
+ "notes": [
+  "Roky a druhy zápisů v records jen podle toho, co bylo na zde zapsaných snímcích přečteno; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1843,
+   "months": "VI",
+   "page": "fol. 6",
+   "by": "jindraj"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1843,
+   "months": "X",
+   "page": "7",
+   "by": "jindraj"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1846,
+   "months": "I",
+   "by": "jindraj"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1848,
+   "months": "II",
+   "page": "fol. 13",
+   "by": "jindraj"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1851,
+   "months": "VII",
+   "page": "17",
+   "by": "jindraj"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1853,
+   "months": "VI",
+   "page": "19",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1847,
+   "months": "II",
+   "page": "30",
+   "by": "jindraj"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1850,
+   "months": "I",
+   "page": "33",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1850,
+   "months": "VIII",
+   "page": "fol. 34",
+   "place": "Dražeň",
+   "by": "jindraj"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1857,
+   "months": "V–I",
+   "page": "fol. 37",
+   "place": "Dražeň",
+   "by": "jindraj"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1859,
+   "months": "XI",
+   "page": "fol. 39",
+   "place": "Dražeň",
+   "by": "jindraj"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1861,
+   "year_to": 1863,
+   "page": "fol. 40",
+   "place": "Dražeň",
+   "by": "jindraj"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1865,
+   "months": "X",
+   "page": "fol. 41",
+   "place": "Dražeň",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1844,
+   "months": "V",
+   "page": "fol. 59",
+   "by": "jindraj"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1864,
+   "months": "XI",
+   "page": "fol. 65",
+   "by": "jindraj"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1838,
+   "year_to": 1839,
+   "months": "XI–I",
+   "page": "82",
+   "by": "jindraj"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1839,
+   "months": "VII",
+   "page": "83",
+   "by": "jindraj"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1839,
+   "months": "X",
+   "page": "84",
+   "by": "jindraj"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1850,
+   "months": "XI",
+   "page": "fol. 88",
+   "place": "Mrtník",
+   "by": "jindraj"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1854,
+   "months": "II",
+   "page": "fol. 90",
+   "by": "jindraj"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1857,
+   "year_to": 1858,
+   "months": "VIII–X",
+   "page": "93",
+   "by": "jindraj"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1859,
+   "months": "V",
+   "page": "94",
+   "by": "jindraj"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1859,
+   "year_to": 1860,
+   "months": "XI–VI",
+   "page": "fol. 95",
+   "by": "jindraj"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1837,
+   "months": "XI",
+   "page": "97",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

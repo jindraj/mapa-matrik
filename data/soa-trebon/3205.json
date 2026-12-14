@@ -1,0 +1,259 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3205",
+ "url": "https://digi.ceskearchivy.cz/3205",
+ "signature": "Dobrš 3",
+ "parish": "Dobrš",
+ "records": {
+  "N": "1784–1803"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1789,
+   "months": "VIII",
+   "page": "42",
+   "by": "jindraj"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1791,
+   "months": "IV",
+   "page": "45",
+   "by": "jindraj"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1793,
+   "months": "II",
+   "page": "46",
+   "by": "jindraj"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1794,
+   "months": "V",
+   "page": "49",
+   "by": "jindraj"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1796,
+   "months": "II",
+   "page": "53",
+   "by": "jindraj"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1799,
+   "months": "XII",
+   "page": "61",
+   "by": "jindraj"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1803,
+   "months": "IV",
+   "page": "67",
+   "by": "jindraj"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1785,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1786,
+   "months": "IV",
+   "page": "89",
+   "place": "Hořejšice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "VI",
+   "page": "90",
+   "place": "Hořejšice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1799,
+   "months": "I",
+   "place": "Hořejšice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1802,
+   "place": "Hořejšice",
+   "by": "jindraj"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1789,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1791,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1794,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1785,
+   "months": "II–VIII",
+   "page": "283",
+   "by": "jindraj"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "I–III",
+   "by": "jindraj"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1787,
+   "months": "XII",
+   "page": "287",
+   "by": "jindraj"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1788,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1789,
+   "months": "XII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1792,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1791,
+   "months": "XI",
+   "page": "293",
+   "place": "Zálesí",
+   "by": "jindraj"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1794,
+   "months": "V",
+   "page": "295",
+   "place": "Zálesí",
+   "by": "jindraj"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1795,
+   "months": "II",
+   "by": "jindraj"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1797,
+   "months": "VI",
+   "place": "Zálesí",
+   "by": "jindraj"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1799,
+   "months": "VII",
+   "by": "jindraj"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1800,
+   "months": "X",
+   "by": "jindraj"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1802,
+   "months": "IV",
+   "by": "jindraj"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1789,
+   "months": "IX",
+   "by": "jindraj"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1792,
+   "months": "XI",
+   "by": "jindraj"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1795,
+   "months": "VIII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}

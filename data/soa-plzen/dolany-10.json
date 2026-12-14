@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-10",
+ "signature": "Dolany 10",
+ "parish": "Dolany",
+ "records": {
+  "O": "1784–1813"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1786,
+   "months": "VIII",
+   "by": "jindraj"
+  }
+ ],
+ "sources": [
+  {
+   "by": "jindraj",
+   "date": "2026-12-14"
+  }
+ ]
+}
